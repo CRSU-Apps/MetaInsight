@@ -180,6 +180,7 @@ without_e2e_diagnostics <- function(code) {
 MetaInsightAppDriver <- R6::R6Class(
   "MetaInsightAppDriver",
   inherit = shinytest2::AppDriver,
+  cloneable = FALSE,
   public = list(
     initialize = function(..., timeout = e2e_timeout) {
       super$initialize(..., timeout = timeout)
