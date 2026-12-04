@@ -22,7 +22,10 @@ jobs:
     name: Deploy to shinyapps
     # allow skipping deployment for commits containing '[automated]' or '[no-deploy]' in the commit message
     if: "!contains(github.event.head_commit.message, '[automated]') && !contains(github.event.head_commit.message, '[no-deploy]')"
-    runs-on: ubuntu-24.04
+    # Test deploys use Ubuntu 22.04 (the OS shinyapps.io builds on), so the Posit Package Manager
+    # URL recorded in the manifest is for jammy binaries. This tests whether shinyapps.io installs
+    # binaries rather than compiling every package, which takes close to its 60-minute build limit.
+    runs-on: ${{ github.event.inputs.deploy_type == 'test' && 'ubuntu-22.04' || 'ubuntu-24.04' }}
     steps:
       - name: Set deployment type
         run: |
@@ -76,6 +79,11 @@ jobs:
           # so install the last rjags 4 release and stop remotes from upgrading it.
           # rsconnect records this version, so shinyapps.io installs it too.
           remotes::install_version("rjags", version = "4-18", repos = "https://cloud.r-project.org")
+          # netmeta >= 3.9-0 imports BigDataStatMeth, which takes ~20 minutes to compile on shinyapps.io
+          # and pushes the build past its 60-minute limit, so deploy the last release before it.
+          # Rankograms differ only slightly (rank probabilities by <2 percentage points for networks
+          # with multi-arm studies). Remove this once shinyapps.io builds are faster.
+          remotes::install_version("netmeta", version = "3.7-0", repos = "https://cloud.r-project.org", upgrade = "never")
           remotes::install_github("CRSU-Apps/MetaInsight", ref = Sys.getenv("current_sha"), upgrade = "never")
         shell: Rscript {0}
         env: 
@@ -93,6 +101,27 @@ jobs:
             Sys.getenv("accountSecret")
           )
           cat(" [OK]\n")
+          # Show the repositories and netmeta version shinyapps.io will be given (written to a
+          # copy of the app so the manifest is not included in the bundle)
+          try({
+            manifest_dir <- file.path(tempdir(), "manifest")
+            dir.create(manifest_dir)
+            file.copy("./inst/shiny", manifest_dir, recursive = TRUE)
+            rsconnect::writeManifest(file.path(manifest_dir, "shiny"))
+            manifest <- jsonlite::read_json(file.path(manifest_dir, "shiny", "manifest.json"))
+            sources <- table(vapply(manifest$packages, function(p) paste0(p$Source, " (", p$Repository %||% "no URL", ")"), ""))
+            cat("Package sources in manifest:\n"); print(sources)
+            cat("netmeta version in manifest:", manifest$packages$netmeta$description$Version, "\n")
+            mi <- manifest$packages$metainsight
+            cat("metainsight in manifest:", mi$description$Version, "from", mi$Source,
+                mi$description$RemoteUsername %||% "", mi$description$RemoteRepo %||% "",
+                "commit", mi$description$RemoteSha %||% "unknown",
+                "(deploying commit", Sys.getenv("GITHUB_SHA"), ")\n")
+            if (!identical(mi$description$RemoteSha, Sys.getenv("GITHUB_SHA"))) {
+              cat("::warning title=metainsight commit mismatch::The manifest's metainsight commit differs from the deployed commit\n")
+            }
+            cat("R repos option:", paste(names(getOption("repos")), getOption("repos"), sep = "=", collapse = ", "), "\n")
+          })
           cat(paste0("Deploying ", Sys.getenv("appName"), "\n"))
           # Deploy application
           rsconnect::deployApp(
