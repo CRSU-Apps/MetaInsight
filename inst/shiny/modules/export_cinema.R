@@ -31,6 +31,11 @@ export_cinema_module_server <- function(id, common, parent_session) {
       return()
     }
     
+    if (nrow(common$configured_data$treatments["Number"]) == 2) {
+      common$logger |> writeLog(type = "error", "CINeMA is applicable to network meta-analysis, which requires at least three treatments. The uploaded dataset contains only two.")
+      return()
+    }
+    
     shinyjs::click("download")
 
   })
