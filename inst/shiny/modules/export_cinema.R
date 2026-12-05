@@ -1,6 +1,7 @@
 export_cinema_module_ui <- function(id) {
   ns <- NS(id)
   tagList(
+    p("When exporting Bayesian NMA results, please run the models in the Heterogeneity tab to get the full range of statistics used by CINeMA."),
     radioButtons(ns("model"), "Select model to export", choices = list("Frequentist" = "freq", "Bayesian" = "bayes")),
     radioButtons(ns("data"), "Select dataset", choices = list("All studies" = "configured_data", "With selected studies excluded" = "subsetted_data")),
     actionButton(ns("run"), "Create CINeMA export file", icon = icon("arrow-turn-down")),
@@ -27,6 +28,11 @@ export_cinema_module_server <- function(id, common, parent_session) {
 
     if (input$model == "bayes" && is.null(common$bayes_model_all)) {
       common$logger |> writeLog(type = "error", go_to = "bayes_model", "Please fit the Bayesian model first")
+      return()
+    }
+    
+    if (nrow(common$configured_data$treatments["Number"]) == 2) {
+      common$logger |> writeLog(type = "error", "CINeMA is applicable to network meta-analysis, which requires at least three treatments. The uploaded dataset contains only two.")
       return()
     }
     

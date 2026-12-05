@@ -7,7 +7,7 @@ test_that("Check bayes_results function works as expected", {
 test_that("{shinytest2} recording: e2e_bayes_results", {
   skip_if(skip_shinytest2)
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), name = "e2e_bayes_results")
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), name = "e2e_bayes_results")
   reload_app(app, bayes_model_path)
   app$set_inputs(tabs = "bayes")
   app$set_inputs(bayesSel = "bayes_results")

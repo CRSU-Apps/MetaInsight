@@ -1,7 +1,7 @@
 test_that("The app can be saved after an analysis and the data restored", {
   skip_if(skip_shinytest2)
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
   app$set_inputs(tabs = "setup")
   app$click("setup_load-run")
   app$set_inputs(setupSel = "setup_configure")
@@ -13,8 +13,8 @@ test_that("The app can be saved after an analysis and the data restored", {
   app$click(selector = "#setup_exclude-collapse .accordion-button")
   app$wait_for_idle()
   # click on study lines
-  click_setup_exclude(app, "Study01")
-  click_setup_exclude(app, "Study25")
+  reset_complete(app, "setup_exclude-complete")
+  click_setup_exclude(app, c("Study01", "Study25"))
   app$wait_for_idle()
 
   app$wait_for_value(input = "setup_exclude-complete", ignore = list(NULL, "", "initial"))
@@ -34,7 +34,7 @@ test_that("The app can be saved after an analysis and the data restored", {
 
   app$stop()
 
-  app_load <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"))
+  app_load <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"))
   expect_true(file.exists(save_file))
   reload_app(app_load, save_file)
 

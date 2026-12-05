@@ -174,7 +174,7 @@ test_that("Should export study contributions", {
 test_that("export_cinema exports frequentist results", {
   skip_if(skip_shinytest2)
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), name = "e2e_export_cinema")
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), name = "e2e_export_cinema")
   reload_app(app, config_path)
   app$set_inputs(tabs = "export")
   app$wait_for_idle(1000)
@@ -199,7 +199,7 @@ test_that("export_cinema exports frequentist results", {
 test_that("export_cinema exports Bayesian results", {
   skip_if(skip_shinytest2)
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), name = "e2e_export_cinema")
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), name = "e2e_export_cinema")
   reload_app(app, bayes_model_path)
   app$set_inputs(tabs = "export")
   app$wait_for_idle(1000)

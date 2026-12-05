@@ -35,7 +35,7 @@ if (!skip_shinytest2){
   options(shinytest2.load_timeout=60000)
 
   if (!file.exists(config_path) || !file.exists(bayes_model_path)){
-    app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
+    app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
     app$set_inputs(tabs = "setup")
     app$wait_for_idle(1000)
     app$upload_file("setup_load-file1" = minimal_data_path)
@@ -63,7 +63,7 @@ if (!skip_shinytest2){
   }
 
   if (!file.exists(baseline_model_path)){
-    app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
+    app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
     app$set_inputs(tabs = "setup")
     app$wait_for_idle(1000)
     app$upload_file("setup_load-file1" = minimal_data_path)
@@ -79,7 +79,7 @@ if (!skip_shinytest2){
   }
 
   if (!file.exists(covariate_model_path)){
-    app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
+    app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
     app$set_inputs(tabs = "setup")
     app$wait_for_idle(1000)
     app$upload_file("setup_load-file1" = minimal_data_path)

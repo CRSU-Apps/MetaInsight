@@ -296,6 +296,19 @@ export_cinema <- function(configured_data, gemtc_results = NULL, anohe = NULL, l
   names(prepared_analysis)[names(prepared_analysis) == "inactive"] <- ifelse(
     is.null(gemtc_results), "bayesian", "frequentist"
   )
+
+  #Add the design-based decomposition of Cochrane's Q
+  decomp <- netmeta::decomp.design(contributions$x)
+  decomp_output <- switch(
+    model_type,
+    "fixed" = decomp$Q.decomp["Between designs", ],
+    "random" = decomp$Q.inc.random
+  )
+  if (!is.na(decomp_output$pval) && decomp_output$df > 0) {
+    names(decomp_output)[names(decomp_output) == "pval"] <- "pvalue"
+    rownames(decomp_output) <- NULL
+    prepared_analysis$frequentist$designByTreatment <- decomp_output
+  }
   
   return(prepared_analysis)
 }
