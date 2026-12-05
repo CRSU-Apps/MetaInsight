@@ -22,10 +22,7 @@ jobs:
     name: Deploy to shinyapps
     # allow skipping deployment for commits containing '[automated]' or '[no-deploy]' in the commit message
     if: "!contains(github.event.head_commit.message, '[automated]') && !contains(github.event.head_commit.message, '[no-deploy]')"
-    # Test deploys use Ubuntu 22.04 (the OS shinyapps.io builds on), so the Posit Package Manager
-    # URL recorded in the manifest is for jammy binaries. This tests whether shinyapps.io installs
-    # binaries rather than compiling every package, which takes close to its 60-minute build limit.
-    runs-on: ${{ github.event.inputs.deploy_type == 'test' && 'ubuntu-22.04' || 'ubuntu-24.04' }}
+    runs-on: ubuntu-24.04
     steps:
       - name: Set deployment type
         run: |
