@@ -207,19 +207,53 @@ export_markdown_module_server <- function(id, common, parent_session, COMPONENT_
       combined_rmd <- combined_rmd[!duplicated(idx) | combined_rmd != ""]
 
       result_file <- export_file_path
-      
+
       if (export_markdown_file_type == ".qmd") {
         writeLines(combined_rmd, result_file, useBytes = TRUE)
       } else {
         if (render_html){
+          # reuse fitted models from the session rather than refitting them.
+          # the code is still shown, but the chunks that fit the models are not
+          # evaluated and the objects are loaded from the session instead
+          cacheable <- c("configured_data", "subsetted_data",
+                         "bayes_model_all", "bayes_model_sub",
+                         "bayes_nodesplit_all", "bayes_nodesplit_sub",
+                         "baseline_model", "covariate_model")
+          session_objects <- Filter(function(x) !is.null(common[[x]]), cacheable)
+
+          if (length(session_objects) > 0){
+            cache_file <- "session_objects.rds"
+            saveRDS(mget(session_objects, envir = common), cache_file)
+            on.exit(unlink(cache_file), add = TRUE)
+
+            # don't evaluate the chunks that create the cached objects
+            chunk_starts <- grep("^```\\{r", combined_rmd)
+            assign_pattern <- paste0("^(", paste(session_objects, collapse = "|"), ") <- ")
+            fit_chunks <- chunk_starts[grepl(assign_pattern, combined_rmd[chunk_starts + 1])]
+            for (start in rev(fit_chunks)){
+              combined_rmd <- append(combined_rmd, "#| eval: false", start)
+            }
+
+            load_chunk <- c("```{r}",
+                            "#| include: false",
+                            glue::glue("list2env(readRDS('{cache_file}'), envir = environment())"),
+                            "```")
+            # insert after the library(metainsight) chunk in the introduction
+            first_chunk_end <- which(combined_rmd == "```")
+            first_chunk_end <- first_chunk_end[first_chunk_end > chunk_starts[1]][1]
+            combined_rmd <- append(combined_rmd, load_chunk, first_chunk_end)
+          }
+
           combined_file_path <- tempfile(pattern = paste0("combined_"),
-                                 fileext = ".qmd")
+                                         fileext = ".qmd")
           writeLines(combined_rmd, combined_file_path)
           on.exit(unlink(combined_file_path))
-            quarto::quarto_render(
-              input = combined_file_path,
-              output_format = "html"
-            )
+
+          quarto::quarto_render(
+            input = combined_file_path,
+            output_format = "html"
+          )
+
           output_file <- gsub("\\.qmd$", ".html", combined_file_path)
           file.copy(output_file, result_file)
         } else {

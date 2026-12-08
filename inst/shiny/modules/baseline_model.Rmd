@@ -8,6 +8,8 @@ baseline_model <- baseline_model(get({{baseline_model_dataset}}),
                                  n_iter = {{baseline_model_n_iter}},
                                  max_iter = {{baseline_model_max_iter}},
                                  check_iter = {{baseline_model_check_iter}})
+```
 
+```{r, echo = {{baseline_model_knit}}, include = {{baseline_model_knit}}}
 dic_table(baseline_model$dic)
 ```

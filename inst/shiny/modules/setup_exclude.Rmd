@@ -3,8 +3,8 @@
 ```
 
 ```{r, echo = {{setup_exclude_knit}}, include = {{setup_exclude_knit}}}
-excluded_studies <- {{setup_exclude_exclusions}}
-subsetted_data <- setup_exclude(configured_data, excluded_studies)
+subsetted_data <- setup_exclude(configured_data,
+                                exclusions = {{setup_exclude_exclusions}})
 ```
 
 ```{asis, echo = {{setup_exclude_knit}}, eval = {{setup_exclude_knit}}, include = {{setup_exclude_knit}}}
@@ -12,6 +12,7 @@ subsetted_data <- setup_exclude(configured_data, excluded_studies)
 {r, results = 'asis'}
 ```
 ```{r, echo = {{setup_exclude_knit}}, include = {{setup_exclude_knit}}}
-setup_exclude_plot(configured_data, excluded_studies)
+setup_exclude_plot(configured_data,
+                   exclusions = {{setup_exclude_exclusions}})
 ```
 
