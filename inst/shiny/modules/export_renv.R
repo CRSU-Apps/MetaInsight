@@ -23,6 +23,3 @@ export_renv_module_server <- function(id, common, parent_session) {
 })
 }
 
-export_renv_module_rmd <- function(common) {
-  list(export_renv_knit = !is.null(common$meta$export_renv$used))
-}

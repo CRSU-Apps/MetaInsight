@@ -127,7 +127,6 @@ setup_configure_module_result <- function(id) {
 }
 
 setup_configure_module_rmd <- function(common){ list(
-  setup_configure_knit = !is.null(common$meta$setup_configure$used),
   setup_configure_reference_treatment = common$meta$setup_configure$reference_treatment,
   setup_configure_ranking_option = common$meta$setup_configure$ranking_option,
   setup_configure_outcome_measure = common$meta$setup_configure$outcome_measure,

@@ -171,7 +171,6 @@ baseline_model_module_result <- function(id) {
 }
 
 baseline_model_module_rmd <- function(common) {list(
-  baseline_model_knit = !is.null(common$meta$baseline_model$used),
   baseline_model_regressor = common$meta$baseline_model$regressor,
   baseline_model_dataset = common$meta$baseline_model$dataset,
   baseline_model_n_iter = common$meta$baseline_model$n_iter,

@@ -132,6 +132,3 @@ bayes_anohe_module_result <- function(id) {
   )
 }
 
-bayes_anohe_module_rmd <- function(common) {
-  list(bayes_anohe_knit = !is.null(common$meta$bayes_anohe$used))
-}

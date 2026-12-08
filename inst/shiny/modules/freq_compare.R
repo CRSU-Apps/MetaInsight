@@ -77,7 +77,4 @@ freq_compare_module_result <- function(id) {
   )
 }
 
-freq_compare_module_rmd <- function(common) {
-  list(freq_compare_knit = !is.null(common$meta$freq_compare$used))
-}
 

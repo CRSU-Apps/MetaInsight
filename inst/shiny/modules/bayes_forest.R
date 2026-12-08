@@ -170,8 +170,7 @@ bayes_forest_module_result <- function(id) {
 
 
 bayes_forest_module_rmd <- function(common) {
-  list(bayes_forest_knit = !is.null(common$meta$bayes_forest$used),
-       bayes_forest_xmin_all = common$meta$bayes_forest$xmin_all,
+  list(bayes_forest_xmin_all = common$meta$bayes_forest$xmin_all,
        bayes_forest_xmax_all = common$meta$bayes_forest$xmax_all,
        bayes_forest_xmin_sub = common$meta$bayes_forest$xmin_sub,
        bayes_forest_xmax_sub = common$meta$bayes_forest$xmax_sub

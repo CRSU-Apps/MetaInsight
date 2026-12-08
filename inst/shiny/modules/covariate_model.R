@@ -226,7 +226,6 @@ covariate_model_module_result <- function(id) {
 }
 
 covariate_model_module_rmd <- function(common){ list(
-  covariate_model_knit = !is.null(common$meta$covariate_model$used),
   covariate_model_dataset = common$meta$covariate_model$dataset,
   covariate_model_covariate_value = common$meta$covariate_model$covariate_value,
   covariate_model_regressor = common$meta$covariate_model$regressor,

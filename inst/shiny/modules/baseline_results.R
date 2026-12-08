@@ -38,7 +38,4 @@ baseline_results_module_result <- function(id) {
 }
 
 
-baseline_results_module_rmd <- function(common) {
-  list(baseline_results_knit = !is.null(common$meta$baseline_results$used))
-}
 

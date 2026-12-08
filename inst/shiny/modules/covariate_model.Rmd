@@ -1,8 +1,6 @@
-```{asis, echo = {{covariate_model_knit}}, eval = {{covariate_model_knit}}, include = {{covariate_model_knit}}}
 ### Fit the covariate model
-```
 
-```{r, echo = {{covariate_model_knit}}, include = {{covariate_model_knit}}}
+```{r}
 covariate_model <- covariate_model(get({{covariate_model_dataset}}), 
                                    covariate_value = {{covariate_model_covariate_value}}, 
                                    regressor_type = {{covariate_model_regressor}},
@@ -11,7 +9,7 @@ covariate_model <- covariate_model(get({{covariate_model_dataset}}),
                                    n_iter = {{covariate_model_n_iter}})
 ```
 
-```{r, echo = {{covariate_model_knit}}, include = {{covariate_model_knit}}}
+```{r}
 dic_table(covariate_model$dic)
 ```
 

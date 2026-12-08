@@ -1,8 +1,6 @@
-```{asis, echo = {{setup_configure_knit}}, eval = {{setup_configure_knit}}, include = {{setup_configure_knit}}}
 ### Configure the analysis and process the data into suitable formats for analysis
-```
 
-```{r, echo = {{setup_configure_knit}}, include = {{setup_configure_knit}}}
+```{r}
 configured_data <- setup_configure(loaded_data, 
                                    reference_treatment = {{setup_configure_reference_treatment}}, 
                                    effects = {{setup_configure_effects}},
@@ -11,7 +9,7 @@ configured_data <- setup_configure(loaded_data,
                                    seed = {{setup_configure_seed}})
 ```
 
-```{r, echo = {{setup_configure_knit}}, include = {{setup_configure_knit}}}
+```{r}
 knitr::kable(setup_configure_table(configured_data),
              row.names = TRUE,
              col.names = NULL,

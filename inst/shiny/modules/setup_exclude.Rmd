@@ -1,17 +1,13 @@
-```{asis, echo = {{setup_exclude_knit}}, eval = {{setup_exclude_knit}}, include = {{setup_exclude_knit}}}
 ### Exclude selected studies from the analysis
-```
 
-```{r, echo = {{setup_exclude_knit}}, include = {{setup_exclude_knit}}}
+```{r}
 subsetted_data <- setup_exclude(configured_data,
                                 exclusions = {{setup_exclude_exclusions}})
 ```
 
-```{asis, echo = {{setup_exclude_knit}}, eval = {{setup_exclude_knit}}, include = {{setup_exclude_knit}}}
 ### Display summary forest plot showing excluded studies
-{r, results = 'asis'}
-```
-```{r, echo = {{setup_exclude_knit}}, include = {{setup_exclude_knit}}}
+
+```{r, results = 'asis'}
 setup_exclude_plot(configured_data,
                    exclusions = {{setup_exclude_exclusions}})
 ```

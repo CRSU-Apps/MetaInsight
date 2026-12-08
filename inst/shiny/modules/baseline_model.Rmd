@@ -1,8 +1,6 @@
-```{asis, echo = {{baseline_model_knit}}, eval = {{baseline_model_knit}}, include = {{baseline_model_knit}}}
 ### Fit the baseline risk model
-```
 
-```{r, echo = {{baseline_model_knit}}, include = {{baseline_model_knit}}}
+```{r}
 baseline_model <- baseline_model(get({{baseline_model_dataset}}), 
                                  regressor = {{baseline_model_regressor}},
                                  n_iter = {{baseline_model_n_iter}},
@@ -10,6 +8,6 @@ baseline_model <- baseline_model(get({{baseline_model_dataset}}),
                                  check_iter = {{baseline_model_check_iter}})
 ```
 
-```{r, echo = {{baseline_model_knit}}, include = {{baseline_model_knit}}}
+```{r}
 dic_table(baseline_model$dic)
 ```

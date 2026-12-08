@@ -1,8 +1,6 @@
-```{asis, echo = {{setup_upgrade_knit}}, eval = {{setup_upgrade_knit}}, include = {{setup_upgrade_knit}}}
 Upgrade data from previous versions of app
-```
 
-```{r, echo = {{setup_upgrade_knit}}, include = {{setup_upgrade_knit}}}
+```{r}
 
 # need to have a think about how to do this.
 
