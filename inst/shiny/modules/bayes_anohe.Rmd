@@ -3,11 +3,16 @@
 Three models are required to generate the heterogeneity statistics, therefore expect it to take three times as long to run as the NMA model.
 
 ```{r}
-knitr::kable(bayes_anohe(bayes_model_all), 
+bayes_anohe_all <- bayes_anohe(bayes_model_all)
+bayes_anohe_sub <- bayes_anohe(bayes_model_sub)
+```
+
+```{r}
+knitr::kable(bayes_anohe_all, 
              caption = "Treatment effects for all studies: comparison of all treatment pairs.")
 ```
 
 ```{r}
-knitr::kable(bayes_anohe(bayes_model_sub), 
+knitr::kable(bayes_anohe_sub, 
              caption = "Treatment effects with selected studies excluded: comparison of all treatment pairs.")
 ```
