@@ -150,6 +150,7 @@ export_markdown_module_server <- function(id, common, parent_session, COMPONENT_
           # evaluated and the objects are loaded from the session instead
           cacheable <- c("configured_data", "subsetted_data",
                          "bayes_model_all", "bayes_model_sub",
+                         "bayes_anohe_all", "bayes_anohe_sub",
                          "bayes_nodesplit_all", "bayes_nodesplit_sub",
                          "baseline_model", "covariate_model")
           session_objects <- Filter(function(x) !is.null(common[[x]]), cacheable)
@@ -230,6 +231,12 @@ export_markdown_module_server <- function(id, common, parent_session, COMPONENT_
 
     # start the task
     observeEvent(input$download, {
+      # objects from running tasks are incomplete so would be missing from the report
+      status <- unlist(lapply(common$tasks, function(x){x$status()}))
+      if (any(status == "running")){
+        common$logger |> writeLog(type = "error", "Please wait for all analyses to finish before downloading the report")
+        return()
+      }
       show_loading_modal("Preparing download...")
       task$invoke()
       results$resume()
