@@ -102,5 +102,16 @@ jobs:
         run: Rscript -e "library(rjags)"  # startup message reports the linked JAGS version
 
       - uses: r-lib/actions/check-r-package@v2
+        env:
+          # shinytest2 timeouts save app logs and screenshots here (see tests/testthat/helper-01-functions.R)
+          E2E_DIAGNOSTICS_DIR: ${{ runner.temp }}/e2e-diagnostics
+
+      - name: Upload shinytest2 diagnostics
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-diagnostics-${{ matrix.config.os }}
+          path: ${{ runner.temp }}/e2e-diagnostics
+          if-no-files-found: ignore
 
 
