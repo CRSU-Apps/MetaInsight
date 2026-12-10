@@ -83,7 +83,6 @@ baseline_ranking_module_result <- function(id) {
 
 
 baseline_ranking_module_rmd <- function(common) {list(
-  baseline_ranking_knit = !is.null(common$meta$baseline_ranking$used),
   baseline_ranking_dataset = common$meta$baseline_ranking$dataset,
   baseline_ranking_colourblind = common$meta$baseline_ranking$colourblind,
   baseline_ranking_simple = common$meta$baseline_ranking$simple,

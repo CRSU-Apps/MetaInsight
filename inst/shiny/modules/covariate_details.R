@@ -16,7 +16,6 @@ covariate_details_module_result <- function(id) {
 }
 
 covariate_details_module_rmd <- function(common) {
-  list(covariate_details_knit = !is.null(common$meta$covariate_details$used),
-       covariate_deviance_knit = !is.null(common$meta$covariate_deviance$used))
+  list(covariate_details_deviance = !is.null(common$meta$covariate_deviance$used))
 }
 

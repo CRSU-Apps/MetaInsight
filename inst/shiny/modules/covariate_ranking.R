@@ -81,7 +81,6 @@ covariate_ranking_module_result <- function(id) {
 }
 
 covariate_ranking_module_rmd <- function(common) {list(
-  covariate_ranking_knit = !is.null(common$meta$covariate_ranking$used),
   covariate_ranking_dataset = common$meta$covariate_ranking$dataset,
   covariate_ranking_colourblind = common$meta$covariate_ranking$colourblind,
   covariate_ranking_simple = common$meta$covariate_ranking$simple,

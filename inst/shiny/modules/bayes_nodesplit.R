@@ -180,7 +180,6 @@ bayes_nodesplit_module_result <- function(id) {
 
 
 bayes_nodesplit_module_rmd <- function(common) {
-  list(bayes_nodesplit_knit_all = !is.null(common$bayes_nodesplit_all),
-       bayes_nodesplit_knit_sub = !is.null(common$bayes_nodesplit_sub))
+  list(bayes_nodesplit_sub = !is.null(common$bayes_nodesplit_sub))
 }
 

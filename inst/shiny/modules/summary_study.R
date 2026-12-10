@@ -125,7 +125,6 @@ summary_study_module_result <- function(id) {
 
 summary_study_module_rmd <- function(common) {
   list(
-    summary_study_knit = !is.null(common$meta$summary_study$used),
     summary_study_width = common$meta$summary_study$width,
     summary_study_colourblind = common$meta$summary_study$colourblind,
     summary_study_x_min = common$meta$summary_study$x_min,

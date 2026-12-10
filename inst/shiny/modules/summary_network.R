@@ -176,7 +176,6 @@ summary_network_module_result <- function(id) {
 }
 
 summary_network_module_rmd <- function(common){ list(
-  summary_network_knit = !is.null(common$meta$summary_network$used),
   summary_network_label_all = common$meta$summary_network$label_all,
   summary_network_label_sub = common$meta$summary_network$label_sub,
   summary_network_style = common$meta$summary_network$style)

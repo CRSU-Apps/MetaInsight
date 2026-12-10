@@ -214,6 +214,15 @@ Each module should have unit tests that check that the function works correctly 
 check that the function works correctly inside the app written with `{shinytest2}`. These are located in `tests/testthat` in a file 
 called `test-<identifier>.R`. It is probably easiest to use tests for an existing module as the basis for the new module.
 
+#### Caching of outputs for html report
+
+The outputs of slow-running tasks should be cached for inclusion in the html report so that it can be rendered without having
+to rerun the tasks. The cached objects are listed in `cacheable` found in the `export_markdown` module. The module Rmd should
+still contain chunks to run the tasks (with names that are identical to those in `cacheable` and `common`), but if those objects
+exist in memory when the report is generated, they will be skipped from being run and instead the objects are inserted in an
+invisible chunk at the start of the report. This means that separate chunks are necessary to generate the cached objects and 
+use the outputs, but `_all` and `_sub` results can both be included in one chunk.
+ 
 ### Testing
 
 After making changes, you should run the tests for the module you have worked on locally and then run the full test suite on GitHub. To run 

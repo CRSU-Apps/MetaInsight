@@ -57,8 +57,7 @@ baseline_forest_module_result <- function(id) {
 }
 
 baseline_forest_module_rmd <- function(common) {
-  list(baseline_forest_knit = !is.null(common$meta$baseline_forest$used),
-       baseline_forest_xmin = common$meta$baseline_forest$xmin,
+  list(baseline_forest_xmin = common$meta$baseline_forest$xmin,
        baseline_forest_xmax = common$meta$baseline_forest$xmax)
 }
 

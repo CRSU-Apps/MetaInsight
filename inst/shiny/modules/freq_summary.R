@@ -91,7 +91,4 @@ freq_summary_module_result <- function(id) {
   )
 }
 
-freq_summary_module_rmd <- function(common) {
-  list(freq_summary_knit = !is.null(common$meta$freq_summary$used))
-}
 

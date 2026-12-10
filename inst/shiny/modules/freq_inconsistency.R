@@ -70,7 +70,4 @@ freq_inconsistency_module_result <- function(id) {
   )
 }
 
-freq_inconsistency_module_rmd <- function(common) {
-  list(freq_inconsistency_knit = !is.null(common$meta$freq_inconsistency$used))
-}
 

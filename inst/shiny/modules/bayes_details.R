@@ -279,7 +279,6 @@ bayes_details_module_result <- function(id) {
 
 
 bayes_details_module_rmd <- function(common) {
-  list(bayes_details_knit = !is.null(common$meta$bayes_details$used),
-       bayes_deviance_knit = !is.null(common$meta$bayes_deviance$used))
+  list(bayes_details_deviance = !is.null(common$meta$bayes_deviance$used))
 }
 

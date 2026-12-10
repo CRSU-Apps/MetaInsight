@@ -66,22 +66,37 @@ jobs:
       - name: Install MetaInsight
         run: |
           cat("Installing MetaInsight from sha: ", Sys.getenv("current_sha"), "\n")
-          install.packages(c("remotes", "BiocManager"))
-          # netmeta (>= 3.9-0) needs BigDataStatMeth, which links to the Bioconductor package Rhdf5lib,
-          # so include the Bioconductor repositories (rsconnect then records them for shinyapps.io)
-          options(repos = BiocManager::repositories())
-          # renv (used by rsconnect) needs BiocVersion to record which Bioconductor release to use
-          BiocManager::install("BiocVersion", update = FALSE, ask = FALSE)
-          # rjags >= 5-0 requires JAGS 5, but this runner (apt) and shinyapps.io provide JAGS 4,
-          # so install the last rjags 4 release and stop remotes from upgrading it.
-          # rsconnect records this version, so shinyapps.io installs it too.
-          remotes::install_version("rjags", version = "4-18", repos = "https://cloud.r-project.org")
-          # netmeta >= 3.9-0 imports BigDataStatMeth, which takes ~20 minutes to compile on shinyapps.io
-          # and pushes the build past its 60-minute limit, so deploy the last release before it.
-          # Rankograms differ only slightly (rank probabilities by <2 percentage points for networks
-          # with multi-arm studies). Remove this once shinyapps.io builds are faster.
-          remotes::install_version("netmeta", version = "3.7-0", repos = "https://cloud.r-project.org", upgrade = "never")
-          remotes::install_github("CRSU-Apps/MetaInsight", ref = Sys.getenv("current_sha"), upgrade = "never")
+          # pak resolves everything in one go and installs Posit Package Manager binaries, so the
+          # pinned versions' dependencies are not compiled from source. rsconnect records the
+          # installed versions, so shinyapps.io installs the same ones.
+          install.packages("pak")
+          pak::pkg_install(c(
+            # rjags >= 5-0 requires JAGS 5, but this runner (apt) and shinyapps.io provide JAGS 4
+            "rjags@4-18",
+            # netmeta >= 3.9-0 imports BigDataStatMeth, which takes ~20 minutes to compile on
+            # shinyapps.io and pushes the build past its 60-minute limit, so deploy the last release
+            # before it. Rankograms differ only slightly (rank probabilities by <2 percentage points
+            # for networks with multi-arm studies). Remove this once shinyapps.io builds are faster.
+            "netmeta@3.7-0",
+            paste0("CRSU-Apps/MetaInsight@", Sys.getenv("current_sha"))
+          ))
+          # rsconnect records the app's packages with renv, which requires every package the app
+          # refers to (including the citation() calls in export_refPackages.R) and their LinkingTo
+          # dependencies (e.g. BH, cpp11), which binary installs skip. Install any that are missing.
+          pak::pkg_install("renv")
+          app_pkgs <- unique(renv::dependencies("inst/shiny", progress = FALSE)$Package)
+          base_pkgs <- rownames(installed.packages(priority = "base"))
+          for (i in 1:5) {
+            ip <- installed.packages()
+            deps <- unlist(tools::package_dependencies(rownames(ip), db = ip, which = c("Depends", "Imports", "LinkingTo")))
+            missing <- setdiff(c(app_pkgs, deps), c(rownames(ip), base_pkgs))
+            if (length(missing) == 0) break
+            cat("Installing packages renv needs:", missing, "\n")
+            pak::pkg_install(missing)
+          }
+          # check the pins held and BigDataStatMeth was not installed
+          stopifnot(packageVersion("rjags") == "4.18", packageVersion("netmeta") == "3.7.0")
+          if (requireNamespace("BigDataStatMeth", quietly = TRUE)) warning("BigDataStatMeth is installed")
         shell: Rscript {0}
         env: 
           GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}

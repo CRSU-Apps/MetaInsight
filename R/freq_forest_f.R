@@ -35,7 +35,8 @@ freq_forest <- function(configured_data, xmin = NULL, xmax = NULL, title = "", l
    meta::forest(configured_data$freq$netmeta,
                 reference.group = configured_data$reference_treatment,
                 pooled = configured_data$effects,
-                xlim = c(xmin, xmax))
+                xlim = c(xmin, xmax),
+                details = FALSE)
    grid::grid.text(title, 0.5, grid::unit(height - 0.25, "inches"), gp=grid::gpar(cex=1.2, fontface = "bold"))
    grid::grid.text(annotation, 0.5, grid::unit(height - 0.65, "inches"), gp=grid::gpar(cex=1))
   },

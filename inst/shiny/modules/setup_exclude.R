@@ -202,7 +202,6 @@ setup_exclude_module_results <- function(id){
 }
 
 setup_exclude_module_rmd <- function(common){ list(
-  setup_exclude_knit = !is.null(common$meta$setup_exclude$used),
   setup_exclude_exclusions = common$meta$setup_exclude$exclusions)
 }
 

@@ -153,7 +153,6 @@ freq_forest_module_result <- function(id) {
 }
 
 freq_forest_module_rmd <- function(common){ list(
-  freq_forest_knit = !is.null(common$meta$freq_forest$used),
   freq_forest_xmin_all = common$meta$freq_forest$xmin_all,
   freq_forest_xmax_all = common$meta$freq_forest$xmax_all,
   freq_forest_xmin_sub = common$meta$freq_forest$xmin_sub,
