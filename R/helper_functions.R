@@ -333,9 +333,12 @@ format_step <- function(x){
 #' @noRd
 crop_svg <- function(svg, margin = 10){
 
+  # render the svg to find the plot content. This uses the original svg because
+  # read_html() lowercases attributes such as viewBox and textLength, which rsvg
+  # then ignores
   pixel_data <- paste(svg, collapse = "\n") |>
-    magick::image_read_svg() |>
-    magick::image_data()
+    charToRaw() |>
+    rsvg::rsvg_raw()
 
   # Create a matrix of pixels containing content
   is_content <- !(

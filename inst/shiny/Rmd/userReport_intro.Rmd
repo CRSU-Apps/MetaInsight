@@ -1,11 +1,3 @@
-```{r, include=FALSE}
-library(knitr)
-knit_engines$set(asis = function(options) {
-  if (options$echo && options$eval) knit_child(text = options$code)
-})
-knitr::opts_chunk$set(message = FALSE, warning = FALSE, eval = FALSE)
-```
-
 <!-- set width of svg images -->
 <style>
 svg {
@@ -15,7 +7,7 @@ svg {
 }
 </style>
 
-Please find below the R code history from your *metainsight* v7.1.1 session. 
+Please find below the R code history from your *metainsight* v7.2.0 session. 
 
 You can reproduce your session results by running this quarto file in RStudio. 
 

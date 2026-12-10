@@ -109,9 +109,20 @@ covariate_model <- function(configured_data,
                                     configured_data$reference_treatment,
                                     configured_data$seed)
 
-    model_output <- suppress_jags_output(gemtc::mtc.run(gemtc_model,
-                                                        n.adapt = n_adapt,
-                                                        n.iter = n_iter))
+    # gemtc passes the control treatment (reg.control) to JAGS as a factor. rjags >= 5-0
+    # warns about non-numeric data, but still converts the factor to its integer code
+    # as earlier versions did, so the model is unaffected and the warning is muffled.
+    model_output <- withCallingHandlers(
+      suppress_jags_output(gemtc::mtc.run(gemtc_model,
+                                          n.adapt = n_adapt,
+                                          n.iter = n_iter)),
+      warning = function(w) {
+        if (grepl("Non-numeric data values supplied for variable(s) reg.control",
+                  conditionMessage(w), fixed = TRUE)) {
+          invokeRestart("muffleWarning")
+        }
+      }
+    )
 
     model_info <- CovariateModelOutput(configured_data$connected_data,
                                        configured_data$treatments,

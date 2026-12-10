@@ -59,8 +59,3 @@ covariate_summary_module_result <- function(id) {
   )
 }
 
-covariate_summary_module_rmd <- function(common) {
-  list(
-    covariate_summary_knit = !is.null(common$meta$covariate_summary$used)
-  )
-}

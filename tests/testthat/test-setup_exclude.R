@@ -83,7 +83,9 @@ test_that("setup_exclude removes the correct studies", {
 test_that("setup_exclude updates interface and loads data into common correctly", {
   skip_if(skip_shinytest2)
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 30000)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
+  app$set_inputs(tabs = "setup")
+  app$wait_for_idle(1000)
   app$upload_file("setup_load-file1" = minimal_data_path)
   app$set_inputs(tabs = "setup")
   app$click("setup_load-run")
@@ -98,8 +100,8 @@ test_that("setup_exclude updates interface and loads data into common correctly"
   app$wait_for_idle()
 
   # click on study lines
-  click_setup_exclude(app, "Leo")
-  click_setup_exclude(app, "Constantine")
+  reset_complete(app, "setup_exclude-complete")
+  click_setup_exclude(app, c("Leo", "Constantine"))
 
   app$wait_for_idle()
   exclusions <- app$get_value(input = "setup_exclude-exclusions")
@@ -142,9 +144,10 @@ test_that("setup_exclude updates interface and loads data into common correctly"
 test_that("setup_exclude launches a note when reference_treatment_sub changes", {
   skip_if(skip_shinytest2)
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 30000)
-  app$upload_file("setup_load-file1" = file.path(test_data_dir, "Cont_long_continuous_cov.csv"))
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
   app$set_inputs(tabs = "setup")
+  app$wait_for_idle(1000)
+  app$upload_file("setup_load-file1" = file.path(test_data_dir, "Cont_long_continuous_cov.csv"))
   app$click("setup_load-run")
   app$set_inputs("setupSel" = "setup_configure")
   app$wait_for_value(input = "setup_configure-ready")
@@ -177,7 +180,7 @@ test_that("setup_exclude launches a note when reference_treatment_sub changes", 
 test_that("setup_exclude restores after loading", {
   skip_if(skip_shinytest2)
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 30000)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
   # already has Minerva excluded
   reload_app(app, config_path)
   # open the accordion

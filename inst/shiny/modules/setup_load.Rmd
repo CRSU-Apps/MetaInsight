@@ -1,8 +1,6 @@
-```{asis, echo = {{setup_load_knit}}, eval = {{setup_load_knit}}, include = {{setup_load_knit}}}
 ### Read the data, assemble into loaded data in and display a table
-```
 
-```{r, echo = {{setup_load_knit}}, include = {{setup_load_knit}}}
+```{r}
 raw_data <- {{setup_load_data}}
 treatments <- {{setup_load_treatments}}
 outcome <- {{setup_load_outcome}}

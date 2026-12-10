@@ -3,7 +3,7 @@ test_that("export_markdown produces a renderable .qmd when no analysis has been 
   skip_if(skip_shinytest2)
   skip_on_os("mac")
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 60000)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
   app$set_inputs(tabs = "export")
   app$set_inputs(exportSel = "export_markdown")
   app$set_inputs("export_markdown-file_type" = ".qmd")
@@ -22,7 +22,7 @@ test_that("export_markdown produces can render a qmd to html when no analysis ha
   skip_if(skip_shinytest2)
   skip_on_os("mac")
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 60000)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
   app$set_inputs(tabs = "export")
   app$set_inputs(exportSel = "export_markdown")
   app$click("export_markdown-download")
@@ -38,7 +38,7 @@ test_that("export_markdown produces a renderable .Rmd file after a frequentist a
   skip_if(skip_shinytest2)
   skip_on_os("mac")
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 60000)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
 
   expected_chunks <- 1 #intro
 
@@ -49,7 +49,7 @@ test_that("export_markdown produces a renderable .Rmd file after a frequentist a
   app$set_inputs(setupSel = "setup_configure")
   app$wait_for_value(input = "setup_configure-ready")
   app$click("setup_configure-run")
-  expected_chunks <- expected_chunks + 2
+  expected_chunks <- expected_chunks + 3
 
   app$set_inputs(tabs = "summary")
 
@@ -129,16 +129,13 @@ test_that("export_markdown produces a renderable .Rmd file after a bayesian anal
   skip_if(skip_shinytest2)
   skip_on_os("mac")
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 60000)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
 
-  app$set_inputs(tabs = "setup")
-  app$set_inputs(setupSel = "setup_reload")
-  app$upload_file("setup_reload-load_session" = bayes_model_path)
-  app$click("setup_reload-goLoad_session")
+  reload_app(app, bayes_model_path)
   app$set_inputs(tabs = "bayes")
 
-  #intro + setup_load + setup_configure (2) + setup_exclude + bayes_model (3)
-  expected_chunks <- 8
+  #intro + setup_load + setup_configure (3) + setup_exclude + bayes_model (3)
+  expected_chunks <- 9
 
   app$set_inputs(bayesSel = "bayes_forest")
   app$click("bayes_forest-run")
@@ -212,19 +209,16 @@ test_that("export_markdown produces a renderable .Rmd file after a covariate ana
   skip_if(skip_shinytest2)
   skip_on_os("mac")
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 60000)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
 
-  app$set_inputs(tabs = "setup")
-  app$set_inputs(setupSel = "setup_reload")
-  app$upload_file("setup_reload-load_session" = covariate_model_path)
-  app$click("setup_reload-goLoad_session")
+  reload_app(app, covariate_model_path)
   app$set_inputs(tabs = "covariate")
 
   # ensure inputs update
   app$set_inputs(covariateSel = "covariate_model")
 
-  # intro + setup_load + setup_configure (2) + setup_exclude + covariate_model
-  expected_chunks <- 6
+  # intro + setup_load + setup_configure (3) + setup_exclude + covariate_model (2)
+  expected_chunks <- 8
 
   app$set_inputs(covariateSel = "covariate_summary")
   app$click("covariate_summary-run")
@@ -304,16 +298,13 @@ test_that("export_markdown produces a renderable .Rmd file after a baseline anal
   skip_if(skip_shinytest2)
   skip_on_os("mac")
 
-  app <- shinytest2::AppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = 60000)
+  app <- MetaInsightAppDriver$new(app_dir = system.file("shiny", package = "metainsight"), timeout = e2e_timeout)
 
-  app$set_inputs(tabs = "setup")
-  app$set_inputs(setupSel = "setup_reload")
-  app$upload_file("setup_reload-load_session" = baseline_model_path)
-  app$click("setup_reload-goLoad_session")
+  reload_app(app, baseline_model_path)
   app$set_inputs(tabs = "baseline")
 
-  #intro + setup_load + setup_configure (2) + setup_exclude + baseline_model
-  expected_chunks <- 6
+  #intro + setup_load + setup_configure (3) + setup_exclude + baseline_model (2)
+  expected_chunks <- 8
 
   app$set_inputs(baselineSel = "baseline_summary")
   app$click("baseline_summary-run")

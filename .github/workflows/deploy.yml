@@ -11,6 +11,7 @@ on:
       deploy_type:
         description: Deploy to release or test
         required: true
+        type: choice
         options:
           - 'test'
           - 'release'
@@ -47,7 +48,7 @@ jobs:
           sudo apt update
           sudo apt install libcurl4-openssl-dev jags libharfbuzz-dev libfribidi-dev libfreetype6-dev libpng-dev libtiff5-dev libjpeg-dev libglpk-dev libmagick++-dev -y
       # Checkout the repo
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       # Setup R (latest version)
       - uses: r-lib/actions/setup-r@v2
       # Get the branch name
@@ -65,8 +66,37 @@ jobs:
       - name: Install MetaInsight
         run: |
           cat("Installing MetaInsight from sha: ", Sys.getenv("current_sha"), "\n")
-          install.packages("remotes")
-          remotes::install_github("CRSU-Apps/MetaInsight", ref = Sys.getenv("current_sha"))
+          # pak resolves everything in one go and installs Posit Package Manager binaries, so the
+          # pinned versions' dependencies are not compiled from source. rsconnect records the
+          # installed versions, so shinyapps.io installs the same ones.
+          install.packages("pak")
+          pak::pkg_install(c(
+            # rjags >= 5-0 requires JAGS 5, but this runner (apt) and shinyapps.io provide JAGS 4
+            "rjags@4-18",
+            # netmeta >= 3.9-0 imports BigDataStatMeth, which takes ~20 minutes to compile on
+            # shinyapps.io and pushes the build past its 60-minute limit, so deploy the last release
+            # before it. Rankograms differ only slightly (rank probabilities by <2 percentage points
+            # for networks with multi-arm studies). Remove this once shinyapps.io builds are faster.
+            "netmeta@3.7-0",
+            paste0("CRSU-Apps/MetaInsight@", Sys.getenv("current_sha"))
+          ))
+          # rsconnect records the app's packages with renv, which requires every package the app
+          # refers to (including the citation() calls in export_refPackages.R) and their LinkingTo
+          # dependencies (e.g. BH, cpp11), which binary installs skip. Install any that are missing.
+          pak::pkg_install("renv")
+          app_pkgs <- unique(renv::dependencies("inst/shiny", progress = FALSE)$Package)
+          base_pkgs <- rownames(installed.packages(priority = "base"))
+          for (i in 1:5) {
+            ip <- installed.packages()
+            deps <- unlist(tools::package_dependencies(rownames(ip), db = ip, which = c("Depends", "Imports", "LinkingTo")))
+            missing <- setdiff(c(app_pkgs, deps), c(rownames(ip), base_pkgs))
+            if (length(missing) == 0) break
+            cat("Installing packages renv needs:", missing, "\n")
+            pak::pkg_install(missing)
+          }
+          # check the pins held and BigDataStatMeth was not installed
+          stopifnot(packageVersion("rjags") == "4.18", packageVersion("netmeta") == "3.7.0")
+          if (requireNamespace("BigDataStatMeth", quietly = TRUE)) warning("BigDataStatMeth is installed")
         shell: Rscript {0}
         env: 
           GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
@@ -83,6 +113,27 @@ jobs:
             Sys.getenv("accountSecret")
           )
           cat(" [OK]\n")
+          # Show the repositories and netmeta version shinyapps.io will be given (written to a
+          # copy of the app so the manifest is not included in the bundle)
+          try({
+            manifest_dir <- file.path(tempdir(), "manifest")
+            dir.create(manifest_dir)
+            file.copy("./inst/shiny", manifest_dir, recursive = TRUE)
+            rsconnect::writeManifest(file.path(manifest_dir, "shiny"))
+            manifest <- jsonlite::read_json(file.path(manifest_dir, "shiny", "manifest.json"))
+            sources <- table(vapply(manifest$packages, function(p) paste0(p$Source, " (", p$Repository %||% "no URL", ")"), ""))
+            cat("Package sources in manifest:\n"); print(sources)
+            cat("netmeta version in manifest:", manifest$packages$netmeta$description$Version, "\n")
+            mi <- manifest$packages$metainsight
+            cat("metainsight in manifest:", mi$description$Version, "from", mi$Source,
+                mi$description$RemoteUsername %||% "", mi$description$RemoteRepo %||% "",
+                "commit", mi$description$RemoteSha %||% "unknown",
+                "(deploying commit", Sys.getenv("GITHUB_SHA"), ")\n")
+            if (!identical(mi$description$RemoteSha, Sys.getenv("GITHUB_SHA"))) {
+              cat("::warning title=metainsight commit mismatch::The manifest's metainsight commit differs from the deployed commit\n")
+            }
+            cat("R repos option:", paste(names(getOption("repos")), getOption("repos"), sep = "=", collapse = ", "), "\n")
+          })
           cat(paste0("Deploying ", Sys.getenv("appName"), "\n"))
           # Deploy application
           rsconnect::deployApp(

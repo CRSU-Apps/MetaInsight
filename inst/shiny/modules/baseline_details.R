@@ -18,7 +18,6 @@ baseline_details_module_result <- function(id) {
 }
 
 baseline_details_module_rmd <- function(common) {
-  list(baseline_details_knit = !is.null(common$meta$baseline_details$used),
-       baseline_deviance_knit = !is.null(common$meta$baseline_deviance$used))
+  list(baseline_details_deviance = !is.null(common$meta$baseline_deviance$used))
 }
 

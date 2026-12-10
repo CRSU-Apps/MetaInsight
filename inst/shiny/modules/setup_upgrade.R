@@ -82,7 +82,6 @@ setup_upgrade_module_server <- function(id, common, parent_session) {
 
 
 setup_upgrade_module_rmd <- function(common){ list(
-  setup_upgrade_knit = !is.null(common$meta$setup_upgrade$used),
   setup_upgrade_uploaded_data = common$meta$setup_upgrade$uploaded_data,
   setup_upgrade_treatment_names = common$meta$setup_upgrade$treatment_names)
   # Variables used in the module's Rmd code
