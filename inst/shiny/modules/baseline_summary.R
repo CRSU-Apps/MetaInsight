@@ -56,8 +56,3 @@ baseline_summary_module_result <- function(id) {
   )
 }
 
-baseline_summary_module_rmd <- function(common) {
-  list(
-    baseline_summary_knit = !is.null(common$meta$baseline_summary$used)
-  )
-}

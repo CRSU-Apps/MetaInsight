@@ -17,6 +17,3 @@ baseline_deviance_module_result <- function(id) {
   metaregression_deviance_module_result(ns("baseline"), "bnma", "baseline_deviance")
 }
 
-baseline_deviance_module_rmd <- function(common) {
-  list(baseline_deviance_knit = !is.null(common$meta$baseline_deviance$used))
-}

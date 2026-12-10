@@ -102,6 +102,3 @@ bayes_compare_module_result <- function(id) {
   )
 }
 
-bayes_compare_module_rmd <- function(common) {
-  list(bayes_compare_knit = !is.null(common$meta$bayes_compare$used))
-}

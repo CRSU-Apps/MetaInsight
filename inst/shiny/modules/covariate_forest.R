@@ -133,8 +133,7 @@ covariate_forest_module_result <- function(id) {
 
 
 covariate_forest_module_rmd <- function(common) {
-  list(covariate_forest_knit = !is.null(common$meta$covariate_forest$used),
-       covariate_forest_xmin = common$meta$covariate_forest$xmin,
+  list(covariate_forest_xmin = common$meta$covariate_forest$xmin,
        covariate_forest_xmax = common$meta$covariate_forest$xmax
        )
 }

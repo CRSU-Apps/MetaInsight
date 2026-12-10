@@ -97,7 +97,4 @@ covariate_deviance_module_result <- function(id) {
   metaregression_deviance_module_result(ns("covariate"), "gemtc", "covariate_deviance")
 }
 
-covariate_deviance_module_rmd <- function(common) {
-  list(covariate_deviance_knit = !is.null(common$meta$covariate_deviance$used))
-}
 

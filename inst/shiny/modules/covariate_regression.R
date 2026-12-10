@@ -299,7 +299,6 @@ covariate_regression_module_result <- function(id) {
 metaregression_regression_module_rmd <- function(common, module){
 
   template <- list(
-    knit = !is.null(common$meta[[module]]$used),
     dataset = common$meta[[module]]$dataset,
     comparators = common$meta[[module]]$comparators,
     covariate = common$meta[[module]]$covariate,

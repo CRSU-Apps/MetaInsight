@@ -71,7 +71,4 @@ covariate_compare_module_result <- function(id) {
   metaregression_compare_module_result(ns("covariate"), "covariate_compare")
 }
 
-covariate_compare_module_rmd <- function(common) {
-  list(covariate_compare_knit = !is.null(common$meta$covariate_compare$used))
-}
 

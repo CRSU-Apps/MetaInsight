@@ -49,7 +49,7 @@ test_that("export_markdown produces a renderable .Rmd file after a frequentist a
   app$set_inputs(setupSel = "setup_configure")
   app$wait_for_value(input = "setup_configure-ready")
   app$click("setup_configure-run")
-  expected_chunks <- expected_chunks + 2
+  expected_chunks <- expected_chunks + 3
 
   app$set_inputs(tabs = "summary")
 
@@ -134,8 +134,8 @@ test_that("export_markdown produces a renderable .Rmd file after a bayesian anal
   reload_app(app, bayes_model_path)
   app$set_inputs(tabs = "bayes")
 
-  #intro + setup_load + setup_configure (2) + setup_exclude + bayes_model (3)
-  expected_chunks <- 8
+  #intro + setup_load + setup_configure (3) + setup_exclude + bayes_model (3)
+  expected_chunks <- 9
 
   app$set_inputs(bayesSel = "bayes_forest")
   app$click("bayes_forest-run")
@@ -217,8 +217,8 @@ test_that("export_markdown produces a renderable .Rmd file after a covariate ana
   # ensure inputs update
   app$set_inputs(covariateSel = "covariate_model")
 
-  # intro + setup_load + setup_configure (2) + setup_exclude + covariate_model
-  expected_chunks <- 6
+  # intro + setup_load + setup_configure (3) + setup_exclude + covariate_model (2)
+  expected_chunks <- 8
 
   app$set_inputs(covariateSel = "covariate_summary")
   app$click("covariate_summary-run")
@@ -303,8 +303,8 @@ test_that("export_markdown produces a renderable .Rmd file after a baseline anal
   reload_app(app, baseline_model_path)
   app$set_inputs(tabs = "baseline")
 
-  #intro + setup_load + setup_configure (2) + setup_exclude + baseline_model
-  expected_chunks <- 6
+  #intro + setup_load + setup_configure (3) + setup_exclude + baseline_model (2)
+  expected_chunks <- 8
 
   app$set_inputs(baselineSel = "baseline_summary")
   app$click("baseline_summary-run")

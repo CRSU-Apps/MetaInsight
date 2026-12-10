@@ -17,7 +17,4 @@ baseline_compare_module_result <- function(id) {
   metaregression_compare_module_result(ns("baseline"), "baseline_compare")
 }
 
-baseline_compare_module_rmd <- function(common) {
-  list(baseline_compare_knit = !is.null(common$meta$baseline_compare$used))
-}
 

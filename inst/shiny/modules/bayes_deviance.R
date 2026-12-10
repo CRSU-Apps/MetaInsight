@@ -200,9 +200,6 @@ bayes_deviance_module_result <- function(id) {
   )
 }
 
-bayes_deviance_module_rmd <- function(common) {
-  list(bayes_deviance_knit = !is.null(common$meta$bayes_deviance$used))
-}
 
 
 

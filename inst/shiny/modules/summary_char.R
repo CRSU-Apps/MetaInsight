@@ -134,7 +134,4 @@ summary_char_module_result <- function(id) {
   )
 }
 
-summary_char_module_rmd <- function(common) {
-  list(summary_char_knit = !is.null(common$meta$summary_char$used))
-}
 
