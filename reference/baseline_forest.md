@@ -74,7 +74,7 @@ fitted_baseline_model <- baseline_model(configured_data = configured_data,
 
 baseline_forest(model = fitted_baseline_model)
 #> <?xml version="1.0" encoding="UTF-8"?>
-#> <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="23 15 439 202">
+#> <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="19 15 443 202">
 #>   <g class="svglite">
 #>     <defs>
 #>       <style type="text/css"><![CDATA[
@@ -103,29 +103,29 @@ baseline_forest(model = fitted_baseline_model)
 #>     </defs>
 #>     <g clip-path="url(#cpMC4wMHw0NjAuODB8MC4wMHwyODUuMDA=)">
 #>       <text x="382.77" y="94.79" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="140.48px" lengthAdjust="spacingAndGlyphs">Mean difference (95% CrI)</text>
-#>       <text x="32.02" y="112.79" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="146.00px" lengthAdjust="spacingAndGlyphs">Compared with the_Great</text>
-#>       <text x="32.02" y="130.79" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="67.61px" lengthAdjust="spacingAndGlyphs">the_Younger</text>
-#>       <polyline points="193.32,126.66 270.46,126.66 " style="stroke-width: 0.75;"/>
-#>       <circle cx="261.80" cy="126.66" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="336.76" y="130.79" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="92.02px" lengthAdjust="spacingAndGlyphs">10.9 (-80.9, 22.5)</text>
-#>       <text x="32.02" y="145.19" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="64.69px" lengthAdjust="spacingAndGlyphs">the_Butcher</text>
-#>       <polyline points="251.76,141.06 289.78,141.06 " style="stroke-width: 0.75;"/>
-#>       <circle cx="262.72" cy="141.06" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="336.76" y="145.19" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="92.02px" lengthAdjust="spacingAndGlyphs">12.1 (-2.55, 48.4)</text>
-#>       <text x="32.02" y="159.59" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="48.69px" lengthAdjust="spacingAndGlyphs">the_Little</text>
-#>       <polyline points="250.28,155.46 323.25,155.46 " style="stroke-width: 0.75;"/>
-#>       <circle cx="262.95" cy="155.46" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="336.76" y="159.59" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="92.02px" lengthAdjust="spacingAndGlyphs">12.5 (-4.54, 93.3)</text>
-#>       <polyline points="253.66,169.86 253.66,97.86 " style="stroke-width: 0.75;"/>
-#>       <polyline points="186.53,162.66 328.26,162.66 " style="stroke-width: 0.75;"/>
-#>       <polyline points="186.53,169.86 186.53,162.66 " style="stroke-width: 0.75;"/>
-#>       <polyline points="328.26,169.86 328.26,162.66 " style="stroke-width: 0.75;"/>
-#>       <text x="253.66" y="181.19" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">0</text>
-#>       <text x="186.53" y="181.19" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="17.34px" lengthAdjust="spacingAndGlyphs">-90</text>
-#>       <text x="328.26" y="181.19" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="20.02px" lengthAdjust="spacingAndGlyphs">100</text>
+#>       <text x="28.69" y="112.79" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="146.00px" lengthAdjust="spacingAndGlyphs">Compared with the_Great</text>
+#>       <text x="28.69" y="130.79" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="67.61px" lengthAdjust="spacingAndGlyphs">the_Younger</text>
+#>       <polyline points="247.55,126.66 316.41,126.66 " style="stroke-width: 0.75;"/>
+#>       <circle cx="262.22" cy="126.66" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="333.43" y="130.79" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="98.69px" lengthAdjust="spacingAndGlyphs">12.5 (-0.967, 62.2)</text>
+#>       <text x="28.69" y="145.19" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="64.69px" lengthAdjust="spacingAndGlyphs">the_Butcher</text>
+#>       <polyline points="240.63,141.06 268.90,141.06 " style="stroke-width: 0.75;"/>
+#>       <circle cx="261.63" cy="141.06" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="333.43" y="145.19" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="91.12px" lengthAdjust="spacingAndGlyphs">11.9 (-7.32, 18.6)</text>
+#>       <text x="28.69" y="159.59" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="48.69px" lengthAdjust="spacingAndGlyphs">the_Little</text>
+#>       <polyline points="187.27,155.46 280.07,155.46 " style="stroke-width: 0.75;"/>
+#>       <circle cx="260.28" cy="155.46" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="333.43" y="159.59" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="92.02px" lengthAdjust="spacingAndGlyphs">10.7 (-56.3, 28.9)</text>
+#>       <polyline points="248.61,169.86 248.61,97.86 " style="stroke-width: 0.75;"/>
+#>       <polyline points="183.19,162.66 324.92,162.66 " style="stroke-width: 0.75;"/>
+#>       <polyline points="183.19,169.86 183.19,162.66 " style="stroke-width: 0.75;"/>
+#>       <polyline points="324.92,169.86 324.92,162.66 " style="stroke-width: 0.75;"/>
+#>       <text x="248.61" y="181.19" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="183.19" y="181.19" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="17.34px" lengthAdjust="spacingAndGlyphs">-60</text>
+#>       <text x="324.92" y="181.19" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="13.34px" lengthAdjust="spacingAndGlyphs">70</text>
 #>       <text x="244.80" y="34.47" text-anchor="middle" style="font-size: 14.40px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="227.16px" lengthAdjust="spacingAndGlyphs">Baseline risk regression analysis</text>
-#>       <text x="244.80" y="53.09" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="219.84px" lengthAdjust="spacingAndGlyphs">Between-study standard deviation: 11.03 </text>
-#>       <text x="244.80" y="67.49" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="184.72px" lengthAdjust="spacingAndGlyphs"> 95% credible interval: 0.45 , 60.48</text>
+#>       <text x="244.80" y="53.09" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="214.06px" lengthAdjust="spacingAndGlyphs">Between-study standard deviation: 5.04 </text>
+#>       <text x="244.80" y="67.49" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="178.05px" lengthAdjust="spacingAndGlyphs"> 95% credible interval: 0.4 , 21.42</text>
 #>       <text x="244.80" y="206.56" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="173.14px" lengthAdjust="spacingAndGlyphs">Value for baseline risk set at 3.3 </text>
 #>     </g>
 #>   </g>

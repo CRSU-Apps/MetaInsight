@@ -50,13 +50,13 @@ fitted_bayes_model <- bayes_model(configured_data = configured_data,
 
 bayes_compare(model = fitted_bayes_model)
 #>                     the_Butcher              the_Great          the_Little
-#> the_Butcher         the_Butcher -12.13 (-15.41, -8.66) -0.08 (-6.65, 5.42)
-#> the_Great   12.13 (8.66, 15.41)              the_Great  12.1 (6.92, 16.29)
-#> the_Little   0.08 (-5.42, 6.65)  -12.1 (-16.29, -6.92)          the_Little
-#> the_Younger   0.51 (-3.7, 5.36) -11.65 (-14.68, -8.13)  0.47 (-6.26, 5.91)
+#> the_Butcher         the_Butcher -12.26 (-15.23, -9.92) -0.04 (-5.95, 4.43)
+#> the_Great   12.26 (9.92, 15.23)              the_Great 12.16 (8.47, 16.73)
+#> the_Little   0.04 (-4.43, 5.95) -12.16 (-16.73, -8.47)          the_Little
+#> the_Younger  0.53 (-3.56, 6.85)  -11.6 (-14.88, -7.76)  0.59 (-5.13, 6.29)
 #>                     the_Younger
-#> the_Butcher  -0.51 (-5.36, 3.7)
-#> the_Great   11.65 (8.13, 14.68)
-#> the_Little  -0.47 (-5.91, 6.26)
+#> the_Butcher -0.53 (-6.85, 3.56)
+#> the_Great    11.6 (7.76, 14.88)
+#> the_Little  -0.59 (-6.29, 5.13)
 #> the_Younger         the_Younger
 ```

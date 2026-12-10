@@ -5,7 +5,12 @@ Prepare project into a JSON format that CINeMA can read.
 ## Usage
 
 ``` r
-export_cinema(configured_data, gemtc_results = NULL, logger = NULL)
+export_cinema(
+  configured_data,
+  gemtc_results = NULL,
+  anohe = NULL,
+  logger = NULL
+)
 ```
 
 ## Arguments
@@ -20,13 +25,17 @@ export_cinema(configured_data, gemtc_results = NULL, logger = NULL)
 - gemtc_results:
 
   Output from
-  [`gemtc::mtc.run()`](https://rdrr.io/pkg/gemtc/man/mtc.run.html), as
-  returned in the `mtcResults` list element from
-  [`bayes_model()`](https://apps.crsu.org.uk/MetaInsight/docs/reference/bayes_model.md).
-  If this parameter is `NULL` then the frequentist analysis results
-  found in 'contributions' are used. If it is not `NULL` then the
-  Bayesian analysis results contained in this parameter are used.
-  Defaults to `NULL`.
+  [`bayes_model()`](https://apps.crsu.org.uk/MetaInsight/docs/reference/bayes_model.md),
+  including `mtcResults` and `mtcNetwork`. If this parameter is `NULL`
+  then the frequentist analysis results found in 'contributions' are
+  used. If it is not `NULL` then the Bayesian analysis results contained
+  in this parameter are used. Defaults to `NULL`.
+
+- anohe:
+
+  Data frame of pairwise and global heterogeneity statistics, created by
+  [`bayes_anohe()`](https://apps.crsu.org.uk/MetaInsight/docs/reference/bayes_anohe.md).
+  Only used when `gemtc_results` is supplied. Defaults to `NULL`.
 
 - logger:
 

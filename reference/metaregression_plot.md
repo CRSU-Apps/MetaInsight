@@ -239,8 +239,8 @@ metaregression_plot(model = fitted_baseline_model,
 #>       <circle cx="1055.74" cy="194.03" r="11.73" style="stroke-width: 2.13; stroke: #BB0000;"/>
 #>       <circle cx="317.61" cy="723.61" r="11.73" style="stroke-width: 2.13; stroke: #BBA000;"/>
 #>       <circle cx="502.14" cy="194.03" r="11.73" style="stroke-width: 2.13; stroke: #BBA000;"/>
-#>       <line x1="1055.74" y1="386.28" x2="1055.74" y2="386.28" style="stroke-width: 2.56; stroke: #BB0000; stroke-linecap: butt;"/>
-#>       <line x1="317.61" y1="503.22" x2="502.14" y2="661.01" style="stroke-width: 2.56; stroke: #BBA000; stroke-linecap: butt;"/>
+#>       <line x1="1055.74" y1="371.43" x2="1055.74" y2="371.43" style="stroke-width: 2.56; stroke: #BB0000; stroke-linecap: butt;"/>
+#>       <line x1="317.61" y1="597.50" x2="502.14" y2="326.12" style="stroke-width: 2.56; stroke: #BBA000; stroke-linecap: butt;"/>
 #>       <rect x="76.29" y="167.55" width="1064.75" height="582.54" style="stroke-width: 4.27; stroke: #777777;"/>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHwxMTUyLjAwfDAuMDB8NzkyLjAw)">

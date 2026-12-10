@@ -559,7 +559,7 @@ freq_summary(configured_data = configured_data)
 #>       </clipPath>
 #>     </defs>
 #>     <g clip-path="url(#cpMTk0LjI2fDM1NC4zMHwyNTcuNTN8MzM0LjM0)">
-#>       <polyline points="200.18,331.49 249.58,280.50 298.97,315.35 348.37,327.51 " style="stroke-width: 1.35;"/>
+#>       <polyline points="200.18,331.49 249.58,281.35 298.97,314.85 348.37,327.16 " style="stroke-width: 1.35;"/>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <line x1="200.18" y1="334.34" x2="348.37" y2="334.34" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
@@ -590,7 +590,7 @@ freq_summary(configured_data = configured_data)
 #>       </clipPath>
 #>     </defs>
 #>     <g clip-path="url(#cpMzc0LjI2fDUzNC4zMHw0MjAuODl8NDk3Ljcx)">
-#>       <polyline points="380.18,494.86 429.58,481.92 478.97,469.47 528.37,462.07 " style="stroke-width: 1.35;"/>
+#>       <polyline points="380.18,494.86 429.58,482.42 478.97,471.25 528.37,459.80 " style="stroke-width: 1.35;"/>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <line x1="380.18" y1="497.71" x2="528.37" y2="497.71" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
@@ -621,7 +621,7 @@ freq_summary(configured_data = configured_data)
 #>       </clipPath>
 #>     </defs>
 #>     <g clip-path="url(#cpNTU0LjI2fDcxNC4zMHw1ODQuMjZ8NjYxLjA4)">
-#>       <polyline points="560.18,658.23 609.58,651.05 658.97,628.64 708.37,623.88 " style="stroke-width: 1.35;"/>
+#>       <polyline points="560.18,658.23 609.58,649.70 658.97,627.36 708.37,626.51 " style="stroke-width: 1.35;"/>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <line x1="560.18" y1="661.08" x2="708.37" y2="661.08" style="stroke-width: 0.60; stroke: #B3B3B3;"/>

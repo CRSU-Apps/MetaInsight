@@ -43,14 +43,14 @@ fitted_baseline_model <- baseline_model(configured_data = configured_data,
                                         check_iter = 10)
 
 baseline_compare(model = fitted_baseline_model)
-#>             the_Great               the_Younger             
-#> the_Great   "the_Great"             "10.9 (-80.9, 22.52)"   
-#> the_Younger "-10.9 (-22.52, 80.9)"  "the_Younger"           
-#> the_Butcher "-12.14 (-48.42, 2.55)" "-1.22 (-121.42, 12.14)"
-#> the_Little  "-12.46 (-93.28, 4.54)" "-1.7 (-154.57, 25.05)" 
-#>             the_Butcher             the_Little            
-#> the_Great   "12.14 (-2.55, 48.42)"  "12.46 (-4.54, 93.28)"
-#> the_Younger "1.22 (-12.14, 121.42)" "1.7 (-25.05, 154.57)"
-#> the_Butcher "the_Butcher"           "0.26 (-34.9, 82.86)" 
-#> the_Little  "-0.26 (-82.86, 34.9)"  "the_Little"          
+#>             the_Great               the_Younger            
+#> the_Great   "the_Great"             "12.49 (-0.97, 62.19)" 
+#> the_Younger "-12.49 (-62.19, 0.97)" "the_Younger"          
+#> the_Butcher "-11.94 (-18.62, 7.32)" "0.49 (-15.13, 69.61)" 
+#> the_Little  "-10.7 (-28.86, 56.25)" "1.51 (-24.51, 111.61)"
+#>             the_Butcher             the_Little              
+#> the_Great   "11.94 (-7.32, 18.62)"  "10.7 (-56.25, 28.86)"  
+#> the_Younger "-0.49 (-69.61, 15.13)" "-1.51 (-111.61, 24.51)"
+#> the_Butcher "the_Butcher"           "-1.04 (-58.24, 15.56)" 
+#> the_Little  "1.04 (-15.56, 58.24)"  "the_Little"            
 ```

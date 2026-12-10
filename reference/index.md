@@ -20,6 +20,9 @@
 - [`baseline_summary()`](https://apps.crsu.org.uk/MetaInsight/docs/reference/baseline_summary.md)
   : Summarise baseline risk
 
+- [`bayes_anohe()`](https://apps.crsu.org.uk/MetaInsight/docs/reference/bayes_anohe.md)
+  : Analysis of heterogeneity
+
 - [`bayes_compare()`](https://apps.crsu.org.uk/MetaInsight/docs/reference/bayes_compare.md)
   [`covariate_compare()`](https://apps.crsu.org.uk/MetaInsight/docs/reference/bayes_compare.md)
   : Compare treatment pairs
