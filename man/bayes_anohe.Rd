@@ -4,10 +4,16 @@
 \alias{bayes_anohe}
 \title{Analysis of heterogeneity}
 \usage{
-bayes_anohe(model, logger = NULL)
+bayes_anohe(model, n_adapt = 5000, n_iter = 20000, logger = NULL)
 }
 \arguments{
 \item{model}{list. Object created by \code{bayes_model()}}
+
+\item{n_adapt}{numeric. Number of adaptation iterations for each of the
+models fitted by \code{gemtc::mtc.anohe()}. Default 5000.}
+
+\item{n_iter}{numeric. Number of iterations for each of the models fitted by
+\code{gemtc::mtc.anohe()}. Default 20000.}
 
 \item{logger}{Stores all notification messages to be displayed in the Log
 Window. Insert the logger reactive list here for running in
@@ -27,6 +33,10 @@ fitted_bayes_model <- bayes_model(configured_data = configured_data,
                                   n_adapt = 100,
                                   n_iter = 100)
 
-bayes_anohe(model = fitted_bayes_model)
+# n_adapt and n_iter are set low to run quickly, but should be left as the
+# default values in real use
+bayes_anohe(model = fitted_bayes_model,
+            n_adapt = 100,
+            n_iter = 100)
 
 }
