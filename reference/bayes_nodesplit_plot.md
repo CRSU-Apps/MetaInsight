@@ -56,7 +56,7 @@ nodesplit_model <- bayes_nodesplit(configured_data,
 
 bayes_nodesplit_plot(nodesplit_model)
 #> <?xml version="1.0" encoding="UTF-8"?>
-#> <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="62 6 464 630">
+#> <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="39 6 510 630">
 #>   <g class="svglite">
 #>     <defs>
 #>       <style type="text/css"><![CDATA[
@@ -83,130 +83,130 @@ bayes_nodesplit_plot(nodesplit_model)
 #>       </clipPath>
 #>     </defs>
 #>     <g clip-path="url(#cpMC4wMHw1NzYuMDB8MC4wMHw3MjAuMDA=)">
-#>       <text x="70.70" y="85.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="30.67px" lengthAdjust="spacingAndGlyphs">Study</text>
-#>       <text x="152.87" y="85.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="40.69px" lengthAdjust="spacingAndGlyphs">P-value</text>
-#>       <text x="445.29" y="85.49" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="142.48px" lengthAdjust="spacingAndGlyphs">Mean Difference (95% CrI)</text>
-#>       <text x="70.70" y="103.49" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="135.33px" lengthAdjust="spacingAndGlyphs">Sibutramine vs Placebo</text>
-#>       <text x="70.70" y="121.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="29.34px" lengthAdjust="spacingAndGlyphs">direct</text>
-#>       <polyline points="269.51,117.36 281.66,117.36 " style="stroke-width: 0.75;"/>
-#>       <circle cx="275.82" cy="117.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="121.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="100.02px" lengthAdjust="spacingAndGlyphs">-1.70 (-2.05, -1.37)</text>
-#>       <text x="70.70" y="135.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="38.69px" lengthAdjust="spacingAndGlyphs">indirect</text>
-#>       <text x="152.87" y="135.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="23.34px" lengthAdjust="spacingAndGlyphs">0.18</text>
-#>       <polyline points="269.45,131.76 321.02,131.76 " style="stroke-width: 0.75;"/>
-#>       <circle cx="292.33" cy="131.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="135.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="109.36px" lengthAdjust="spacingAndGlyphs">-0.766 (-2.06, 0.853)</text>
-#>       <text x="70.70" y="150.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="42.02px" lengthAdjust="spacingAndGlyphs">network</text>
-#>       <polyline points="271.42,146.16 281.96,146.16 " style="stroke-width: 0.75;"/>
-#>       <circle cx="276.64" cy="146.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="150.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="100.02px" lengthAdjust="spacingAndGlyphs">-1.65 (-1.95, -1.35)</text>
-#>       <text x="70.70" y="168.29" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="108.00px" lengthAdjust="spacingAndGlyphs">Orlistat vs Placebo</text>
-#>       <text x="70.70" y="186.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="29.34px" lengthAdjust="spacingAndGlyphs">direct</text>
-#>       <polyline points="276.84,182.16 294.50,182.16 " style="stroke-width: 0.75;"/>
-#>       <circle cx="285.46" cy="182.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="186.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="106.69px" lengthAdjust="spacingAndGlyphs">-1.15 (-1.64, -0.643)</text>
-#>       <text x="70.70" y="200.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="38.69px" lengthAdjust="spacingAndGlyphs">indirect</text>
-#>       <text x="152.87" y="200.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="23.34px" lengthAdjust="spacingAndGlyphs">0.82</text>
-#>       <polyline points="263.95,196.56 305.41,196.56 " style="stroke-width: 0.75;"/>
-#>       <circle cx="281.99" cy="196.56" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="200.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="113.36px" lengthAdjust="spacingAndGlyphs">-1.35 (-2.37, -0.0275)</text>
-#>       <text x="70.70" y="215.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="42.02px" lengthAdjust="spacingAndGlyphs">network</text>
-#>       <polyline points="279.81,210.96 292.54,210.96 " style="stroke-width: 0.75;"/>
-#>       <circle cx="285.49" cy="210.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="215.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="106.69px" lengthAdjust="spacingAndGlyphs">-1.15 (-1.47, -0.754)</text>
-#>       <text x="70.70" y="233.09" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="131.33px" lengthAdjust="spacingAndGlyphs">Sibutramine vs Orlistat</text>
-#>       <text x="70.70" y="251.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="29.34px" lengthAdjust="spacingAndGlyphs">direct</text>
-#>       <polyline points="286.74,246.96 307.52,246.96 " style="stroke-width: 0.75;"/>
-#>       <circle cx="297.78" cy="246.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="251.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="116.03px" lengthAdjust="spacingAndGlyphs">-0.458 (-1.08, 0.0912)</text>
-#>       <text x="70.70" y="265.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="38.69px" lengthAdjust="spacingAndGlyphs">indirect</text>
-#>       <text x="152.87" y="265.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="23.34px" lengthAdjust="spacingAndGlyphs">0.64</text>
-#>       <polyline points="280.26,261.36 305.08,261.36 " style="stroke-width: 0.75;"/>
-#>       <circle cx="293.14" cy="261.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="265.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="120.03px" lengthAdjust="spacingAndGlyphs">-0.720 (-1.45, -0.0460)</text>
-#>       <text x="70.70" y="279.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="42.02px" lengthAdjust="spacingAndGlyphs">network</text>
-#>       <polyline points="289.10,275.76 303.02,275.76 " style="stroke-width: 0.75;"/>
-#>       <circle cx="296.82" cy="275.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="279.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="120.03px" lengthAdjust="spacingAndGlyphs">-0.512 (-0.949, -0.163)</text>
-#>       <text x="70.70" y="297.89" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="119.31px" lengthAdjust="spacingAndGlyphs">Orli_Sibut vs Orlistat</text>
-#>       <text x="70.70" y="315.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="29.34px" lengthAdjust="spacingAndGlyphs">direct</text>
-#>       <polyline points="258.76,311.76 304.89,311.76 " style="stroke-width: 0.75;"/>
-#>       <circle cx="279.99" cy="311.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="315.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="113.36px" lengthAdjust="spacingAndGlyphs">-1.46 (-2.66, -0.0572)</text>
-#>       <text x="70.70" y="330.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="38.69px" lengthAdjust="spacingAndGlyphs">indirect</text>
-#>       <text x="152.87" y="330.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="23.34px" lengthAdjust="spacingAndGlyphs">0.03</text>
-#>       <polyline points="292.23,326.16 371.64,326.16 " style="stroke-width: 0.75;"/>
-#>       <circle cx="329.40" cy="326.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="330.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="98.69px" lengthAdjust="spacingAndGlyphs">1.33 (-0.772, 3.71)</text>
-#>       <text x="70.70" y="344.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="42.02px" lengthAdjust="spacingAndGlyphs">network</text>
-#>       <polyline points="274.75,340.56 305.47,340.56 " style="stroke-width: 0.75;"/>
-#>       <circle cx="290.28" cy="340.56" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="344.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="120.03px" lengthAdjust="spacingAndGlyphs">-0.882 (-1.76, -0.0241)</text>
-#>       <text x="70.70" y="362.69" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="146.64px" lengthAdjust="spacingAndGlyphs">Orli_Sibut vs Sibutramine</text>
-#>       <text x="70.70" y="380.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="29.34px" lengthAdjust="spacingAndGlyphs">direct</text>
-#>       <polyline points="274.11,376.56 313.95,376.56 " style="stroke-width: 0.75;"/>
-#>       <circle cx="294.01" cy="376.56" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="380.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="109.36px" lengthAdjust="spacingAndGlyphs">-0.671 (-1.79, 0.454)</text>
-#>       <text x="70.70" y="395.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="38.69px" lengthAdjust="spacingAndGlyphs">indirect</text>
-#>       <text x="152.87" y="395.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="30.02px" lengthAdjust="spacingAndGlyphs">0.045</text>
-#>       <polyline points="304.96,390.96 367.52,390.96 " style="stroke-width: 0.75;"/>
-#>       <circle cx="337.41" cy="390.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="395.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="105.36px" lengthAdjust="spacingAndGlyphs">1.78 (-0.0533, 3.48)</text>
-#>       <text x="70.70" y="409.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="42.02px" lengthAdjust="spacingAndGlyphs">network</text>
-#>       <polyline points="286.45,405.36 315.01,405.36 " style="stroke-width: 0.75;"/>
-#>       <circle cx="298.92" cy="405.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="409.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="109.36px" lengthAdjust="spacingAndGlyphs">-0.394 (-1.10, 0.514)</text>
-#>       <text x="70.70" y="427.49" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="124.00px" lengthAdjust="spacingAndGlyphs">Metformin vs Placebo</text>
-#>       <text x="70.70" y="445.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="29.34px" lengthAdjust="spacingAndGlyphs">direct</text>
-#>       <polyline points="255.35,441.36 315.94,441.36 " style="stroke-width: 0.75;"/>
-#>       <circle cx="286.99" cy="441.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="445.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="102.69px" lengthAdjust="spacingAndGlyphs">-1.07 (-2.85, 0.567)</text>
-#>       <text x="70.70" y="459.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="38.69px" lengthAdjust="spacingAndGlyphs">indirect</text>
-#>       <text x="152.87" y="459.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="30.02px" lengthAdjust="spacingAndGlyphs">0.235</text>
-#>       <polyline points="241.09,455.76 279.69,455.76 " style="stroke-width: 0.75;"/>
-#>       <circle cx="262.32" cy="455.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="459.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="100.02px" lengthAdjust="spacingAndGlyphs">-2.46 (-3.66, -1.48)</text>
-#>       <text x="70.70" y="474.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="42.02px" lengthAdjust="spacingAndGlyphs">network</text>
-#>       <polyline points="252.62,470.16 286.60,470.16 " style="stroke-width: 0.75;"/>
-#>       <circle cx="268.54" cy="470.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="474.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="99.12px" lengthAdjust="spacingAndGlyphs">-2.11 (-3.01, -1.09)</text>
-#>       <text x="70.70" y="492.29" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="120.00px" lengthAdjust="spacingAndGlyphs">Metformin vs Orlistat</text>
-#>       <text x="70.70" y="510.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="29.34px" lengthAdjust="spacingAndGlyphs">direct</text>
-#>       <polyline points="259.50,506.16 300.19,506.16 " style="stroke-width: 0.75;"/>
-#>       <circle cx="282.05" cy="506.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="510.29" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="106.69px" lengthAdjust="spacingAndGlyphs">-1.35 (-2.62, -0.322)</text>
-#>       <text x="70.70" y="524.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="38.69px" lengthAdjust="spacingAndGlyphs">indirect</text>
-#>       <text x="152.87" y="524.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="22.45px" lengthAdjust="spacingAndGlyphs">0.11</text>
-#>       <polyline points="280.89,520.56 336.76,520.56 " style="stroke-width: 0.75;"/>
-#>       <circle cx="306.79" cy="520.56" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="524.69" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="105.36px" lengthAdjust="spacingAndGlyphs">0.0501 (-1.41, 1.74)</text>
-#>       <text x="70.70" y="539.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="42.02px" lengthAdjust="spacingAndGlyphs">network</text>
-#>       <polyline points="272.88,534.96 307.07,534.96 " style="stroke-width: 0.75;"/>
-#>       <circle cx="288.76" cy="534.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="539.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="116.03px" lengthAdjust="spacingAndGlyphs">-0.968 (-1.86, 0.0658)</text>
-#>       <text x="70.70" y="557.09" style="font-size: 12.00px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="147.33px" lengthAdjust="spacingAndGlyphs">Metformin vs Sibutramine</text>
-#>       <text x="70.70" y="575.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="29.34px" lengthAdjust="spacingAndGlyphs">direct</text>
-#>       <polyline points="291.66,570.96 346.48,570.96 " style="stroke-width: 0.75;"/>
-#>       <circle cx="319.98" cy="570.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="575.09" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="105.36px" lengthAdjust="spacingAndGlyphs">0.795 (-0.804, 2.29)</text>
-#>       <text x="70.70" y="589.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="38.69px" lengthAdjust="spacingAndGlyphs">indirect</text>
-#>       <text x="152.87" y="589.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="22.45px" lengthAdjust="spacingAndGlyphs">0.11</text>
-#>       <polyline points="268.08,585.36 314.25,585.36 " style="stroke-width: 0.75;"/>
-#>       <circle cx="291.31" cy="585.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="589.49" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="109.36px" lengthAdjust="spacingAndGlyphs">-0.823 (-2.13, 0.471)</text>
-#>       <text x="70.70" y="603.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="42.02px" lengthAdjust="spacingAndGlyphs">network</text>
-#>       <polyline points="281.50,599.76 313.48,599.76 " style="stroke-width: 0.75;"/>
-#>       <circle cx="298.38" cy="599.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="385.27" y="603.89" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="109.36px" lengthAdjust="spacingAndGlyphs">-0.424 (-1.38, 0.428)</text>
-#>       <polyline points="305.90,614.16 305.90,88.56 " style="stroke-width: 0.75;"/>
-#>       <polyline points="235.03,606.96 376.77,606.96 " style="stroke-width: 0.75;"/>
-#>       <polyline points="235.03,614.16 235.03,606.96 " style="stroke-width: 0.75;"/>
-#>       <polyline points="376.77,614.16 376.77,606.96 " style="stroke-width: 0.75;"/>
-#>       <text x="305.90" y="625.49" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">0</text>
-#>       <text x="235.03" y="625.49" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="10.67px" lengthAdjust="spacingAndGlyphs">-4</text>
-#>       <text x="376.77" y="625.49" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">4</text>
-#>       <text x="302.40" y="25.83" text-anchor="middle" style="font-size: 14.40px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="256.73px" lengthAdjust="spacingAndGlyphs">Inconsistency test with nodesplitting </text>
-#>       <text x="302.40" y="43.11" text-anchor="middle" style="font-size: 14.40px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="139.97px" lengthAdjust="spacingAndGlyphs">model for all studies</text>
+#>       <text x="47.61" y="85.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.67px" lengthAdjust="spacingAndGlyphs">Study</text>
+#>       <text x="144.42" y="85.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="43.77px" lengthAdjust="spacingAndGlyphs">P-value</text>
+#>       <text x="459.93" y="85.73" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="158.95px" lengthAdjust="spacingAndGlyphs">Mean Difference (95% CrI)</text>
+#>       <text x="47.61" y="103.73" style="font-size: 12.00px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="159.34px" lengthAdjust="spacingAndGlyphs">Sibutramine vs Placebo</text>
+#>       <text x="47.61" y="121.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.31px" lengthAdjust="spacingAndGlyphs">direct</text>
+#>       <polyline points="277.58,117.36 288.37,117.36 " style="stroke-width: 0.75;"/>
+#>       <circle cx="282.60" cy="117.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="121.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="114.00px" lengthAdjust="spacingAndGlyphs">-1.66 (-1.95, -1.34)</text>
+#>       <text x="47.61" y="136.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.25px" lengthAdjust="spacingAndGlyphs">indirect</text>
+#>       <text x="144.42" y="136.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">0.285</text>
+#>       <polyline points="273.66,131.76 319.94,131.76 " style="stroke-width: 0.75;"/>
+#>       <circle cx="297.19" cy="131.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="136.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.95px" lengthAdjust="spacingAndGlyphs">-0.842 (-2.17, 0.443)</text>
+#>       <text x="47.61" y="150.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="48.75px" lengthAdjust="spacingAndGlyphs">network</text>
+#>       <polyline points="277.32,146.16 287.13,146.16 " style="stroke-width: 0.75;"/>
+#>       <circle cx="282.06" cy="146.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="150.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="114.00px" lengthAdjust="spacingAndGlyphs">-1.70 (-1.96, -1.41)</text>
+#>       <text x="47.61" y="168.53" style="font-size: 12.00px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="127.45px" lengthAdjust="spacingAndGlyphs">Orlistat vs Placebo</text>
+#>       <text x="47.61" y="186.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.31px" lengthAdjust="spacingAndGlyphs">direct</text>
+#>       <polyline points="282.82,182.16 299.37,182.16 " style="stroke-width: 0.75;"/>
+#>       <circle cx="290.79" cy="182.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="186.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="121.64px" lengthAdjust="spacingAndGlyphs">-1.20 (-1.65, -0.718)</text>
+#>       <text x="47.61" y="200.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.25px" lengthAdjust="spacingAndGlyphs">indirect</text>
+#>       <text x="144.42" y="200.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="26.73px" lengthAdjust="spacingAndGlyphs">0.85</text>
+#>       <polyline points="269.17,196.56 311.06,196.56 " style="stroke-width: 0.75;"/>
+#>       <circle cx="292.74" cy="196.56" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="200.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="129.28px" lengthAdjust="spacingAndGlyphs">-1.09 (-2.42, -0.0586)</text>
+#>       <text x="47.61" y="215.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="48.75px" lengthAdjust="spacingAndGlyphs">network</text>
+#>       <polyline points="285.83,210.96 298.11,210.96 " style="stroke-width: 0.75;"/>
+#>       <circle cx="291.88" cy="210.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="215.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="121.64px" lengthAdjust="spacingAndGlyphs">-1.14 (-1.48, -0.790)</text>
+#>       <text x="47.61" y="233.33" style="font-size: 12.00px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="157.30px" lengthAdjust="spacingAndGlyphs">Sibutramine vs Orlistat</text>
+#>       <text x="47.61" y="251.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.31px" lengthAdjust="spacingAndGlyphs">direct</text>
+#>       <polyline points="292.15,246.96 315.38,246.96 " style="stroke-width: 0.75;"/>
+#>       <circle cx="304.70" cy="246.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="251.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.95px" lengthAdjust="spacingAndGlyphs">-0.418 (-1.13, 0.186)</text>
+#>       <text x="47.61" y="265.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.25px" lengthAdjust="spacingAndGlyphs">indirect</text>
+#>       <text x="144.42" y="265.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">0.565</text>
+#>       <polyline points="284.22,261.36 313.17,261.36 " style="stroke-width: 0.75;"/>
+#>       <circle cx="299.26" cy="261.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="265.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="132.59px" lengthAdjust="spacingAndGlyphs">-0.724 (-1.57, 0.0608)</text>
+#>       <text x="47.61" y="280.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="48.75px" lengthAdjust="spacingAndGlyphs">network</text>
+#>       <polyline points="295.93,275.76 309.17,275.76 " style="stroke-width: 0.75;"/>
+#>       <circle cx="302.02" cy="275.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="280.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="136.92px" lengthAdjust="spacingAndGlyphs">-0.569 (-0.913, -0.165)</text>
+#>       <text x="47.61" y="298.13" style="font-size: 12.00px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="140.33px" lengthAdjust="spacingAndGlyphs">Orli_Sibut vs Orlistat</text>
+#>       <text x="47.61" y="316.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.31px" lengthAdjust="spacingAndGlyphs">direct</text>
+#>       <polyline points="267.12,311.76 302.61,311.76 " style="stroke-width: 0.75;"/>
+#>       <circle cx="286.09" cy="311.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="316.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="121.64px" lengthAdjust="spacingAndGlyphs">-1.47 (-2.54, -0.535)</text>
+#>       <text x="47.61" y="330.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.25px" lengthAdjust="spacingAndGlyphs">indirect</text>
+#>       <text x="144.42" y="330.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">0.035</text>
+#>       <polyline points="296.75,326.16 371.65,326.16 " style="stroke-width: 0.75;"/>
+#>       <circle cx="333.84" cy="326.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="330.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="112.98px" lengthAdjust="spacingAndGlyphs">1.23 (-0.866, 3.36)</text>
+#>       <text x="47.61" y="344.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="48.75px" lengthAdjust="spacingAndGlyphs">network</text>
+#>       <polyline points="281.02,340.56 311.49,340.56 " style="stroke-width: 0.75;"/>
+#>       <circle cx="293.02" cy="340.56" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="344.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="129.28px" lengthAdjust="spacingAndGlyphs">-1.08 (-1.75, -0.0341)</text>
+#>       <text x="47.61" y="362.93" style="font-size: 12.00px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="172.22px" lengthAdjust="spacingAndGlyphs">Orli_Sibut vs Sibutramine</text>
+#>       <text x="47.61" y="380.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.31px" lengthAdjust="spacingAndGlyphs">direct</text>
+#>       <polyline points="277.37,376.56 319.20,376.56 " style="stroke-width: 0.75;"/>
+#>       <circle cx="299.41" cy="376.56" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="380.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.95px" lengthAdjust="spacingAndGlyphs">-0.716 (-1.96, 0.401)</text>
+#>       <text x="47.61" y="395.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.25px" lengthAdjust="spacingAndGlyphs">indirect</text>
+#>       <text x="144.42" y="395.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">0.025</text>
+#>       <polyline points="304.34,390.96 382.03,390.96 " style="stroke-width: 0.75;"/>
+#>       <circle cx="343.61" cy="390.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="395.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="112.98px" lengthAdjust="spacingAndGlyphs">1.78 (-0.438, 3.95)</text>
+#>       <text x="47.61" y="409.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="48.75px" lengthAdjust="spacingAndGlyphs">network</text>
+#>       <polyline points="290.39,405.36 318.76,405.36 " style="stroke-width: 0.75;"/>
+#>       <circle cx="303.08" cy="405.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="409.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.95px" lengthAdjust="spacingAndGlyphs">-0.509 (-1.22, 0.376)</text>
+#>       <text x="47.61" y="427.73" style="font-size: 12.00px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="146.77px" lengthAdjust="spacingAndGlyphs">Metformin vs Placebo</text>
+#>       <text x="47.61" y="445.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.31px" lengthAdjust="spacingAndGlyphs">direct</text>
+#>       <polyline points="261.95,441.36 321.23,441.36 " style="stroke-width: 0.75;"/>
+#>       <circle cx="291.09" cy="441.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="445.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="117.31px" lengthAdjust="spacingAndGlyphs">-1.19 (-2.83, 0.516)</text>
+#>       <text x="47.61" y="460.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.25px" lengthAdjust="spacingAndGlyphs">indirect</text>
+#>       <text x="144.42" y="460.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="26.73px" lengthAdjust="spacingAndGlyphs">0.19</text>
+#>       <polyline points="244.44,455.76 288.59,455.76 " style="stroke-width: 0.75;"/>
+#>       <circle cx="268.03" cy="455.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="460.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="114.00px" lengthAdjust="spacingAndGlyphs">-2.49 (-3.82, -1.33)</text>
+#>       <text x="47.61" y="474.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="48.75px" lengthAdjust="spacingAndGlyphs">network</text>
+#>       <polyline points="259.03,470.16 288.57,470.16 " style="stroke-width: 0.75;"/>
+#>       <circle cx="273.67" cy="470.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="474.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="114.00px" lengthAdjust="spacingAndGlyphs">-2.17 (-3.00, -1.33)</text>
+#>       <text x="47.61" y="492.53" style="font-size: 12.00px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="144.72px" lengthAdjust="spacingAndGlyphs">Metformin vs Orlistat</text>
+#>       <text x="47.61" y="510.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.31px" lengthAdjust="spacingAndGlyphs">direct</text>
+#>       <polyline points="264.78,506.16 305.53,506.16 " style="stroke-width: 0.75;"/>
+#>       <circle cx="287.33" cy="506.16" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="510.53" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="121.64px" lengthAdjust="spacingAndGlyphs">-1.40 (-2.67, -0.371)</text>
+#>       <text x="47.61" y="524.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.25px" lengthAdjust="spacingAndGlyphs">indirect</text>
+#>       <text x="144.42" y="524.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">0.115</text>
+#>       <polyline points="288.00,520.56 344.42,520.56 " style="stroke-width: 0.75;"/>
+#>       <circle cx="310.77" cy="520.56" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="524.93" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.95px" lengthAdjust="spacingAndGlyphs">-0.0750 (-1.36, 1.82)</text>
+#>       <text x="47.61" y="539.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="48.75px" lengthAdjust="spacingAndGlyphs">network</text>
+#>       <polyline points="275.90,534.96 308.47,534.96 " style="stroke-width: 0.75;"/>
+#>       <circle cx="294.25" cy="534.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="539.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="121.64px" lengthAdjust="spacingAndGlyphs">-1.01 (-2.04, -0.205)</text>
+#>       <text x="47.61" y="557.33" style="font-size: 12.00px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="176.61px" lengthAdjust="spacingAndGlyphs">Metformin vs Sibutramine</text>
+#>       <text x="47.61" y="575.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="34.31px" lengthAdjust="spacingAndGlyphs">direct</text>
+#>       <polyline points="295.24,570.96 353.17,570.96 " style="stroke-width: 0.75;"/>
+#>       <circle cx="326.77" cy="570.96" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="575.33" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="120.62px" lengthAdjust="spacingAndGlyphs">0.829 (-0.951, 2.32)</text>
+#>       <text x="47.61" y="589.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.25px" lengthAdjust="spacingAndGlyphs">indirect</text>
+#>       <text x="144.42" y="589.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="26.73px" lengthAdjust="spacingAndGlyphs">0.12</text>
+#>       <polyline points="276.92,585.36 314.98,585.36 " style="stroke-width: 0.75;"/>
+#>       <circle cx="294.74" cy="585.36" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="589.73" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.95px" lengthAdjust="spacingAndGlyphs">-0.980 (-1.99, 0.163)</text>
+#>       <text x="47.61" y="604.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="48.75px" lengthAdjust="spacingAndGlyphs">network</text>
+#>       <polyline points="287.94,599.76 318.02,599.76 " style="stroke-width: 0.75;"/>
+#>       <circle cx="304.16" cy="599.76" r="2.88" style="stroke-width: 0.75; fill: #FFFFFF;"/>
+#>       <text x="391.47" y="604.13" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.95px" lengthAdjust="spacingAndGlyphs">-0.448 (-1.36, 0.335)</text>
+#>       <polyline points="312.10,614.16 312.10,88.56 " style="stroke-width: 0.75;"/>
+#>       <polyline points="241.23,606.96 382.96,606.96 " style="stroke-width: 0.75;"/>
+#>       <polyline points="241.23,614.16 241.23,606.96 " style="stroke-width: 0.75;"/>
+#>       <polyline points="382.96,614.16 382.96,606.96 " style="stroke-width: 0.75;"/>
+#>       <text x="312.10" y="625.73" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="241.23" y="625.73" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="11.97px" lengthAdjust="spacingAndGlyphs">-4</text>
+#>       <text x="382.96" y="625.73" text-anchor="middle" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">4</text>
+#>       <text x="302.40" y="26.13" text-anchor="middle" style="font-size: 14.40px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="306.81px" lengthAdjust="spacingAndGlyphs">Inconsistency test with nodesplitting </text>
+#>       <text x="302.40" y="43.41" text-anchor="middle" style="font-size: 14.40px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="167.02px" lengthAdjust="spacingAndGlyphs">model for all studies</text>
 #>     </g>
 #>   </g>
 #> </svg>

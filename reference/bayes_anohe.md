@@ -7,7 +7,7 @@ using
 ## Usage
 
 ``` r
-bayes_anohe(model, logger = NULL)
+bayes_anohe(model, n_adapt = 5000, n_iter = 20000, logger = NULL)
 ```
 
 ## Arguments
@@ -16,6 +16,19 @@ bayes_anohe(model, logger = NULL)
 
   list. Object created by
   [`bayes_model()`](https://apps.crsu.org.uk/MetaInsight/docs/reference/bayes_model.md)
+
+- n_adapt:
+
+  numeric. Number of adaptation iterations for each of the models fitted
+  by
+  [`gemtc::mtc.anohe()`](https://rdrr.io/pkg/gemtc/man/mtc.anohe.html).
+  Default 5000.
+
+- n_iter:
+
+  numeric. Number of iterations for each of the models fitted by
+  [`gemtc::mtc.anohe()`](https://rdrr.io/pkg/gemtc/man/mtc.anohe.html).
+  Default 20000.
 
 - logger:
 
@@ -38,7 +51,11 @@ fitted_bayes_model <- bayes_model(configured_data = configured_data,
                                   n_adapt = 100,
                                   n_iter = 100)
 
-bayes_anohe(model = fitted_bayes_model)
+# n_adapt and n_iter are set low to run quickly, but should be left as the
+# default values in real use
+bayes_anohe(model = fitted_bayes_model,
+            n_adapt = 100,
+            n_iter = 100)
 #> Compiling model graph
 #>    Resolving undeclared variables
 #>    Allocating nodes
@@ -72,6 +89,6 @@ bayes_anohe(model = fitted_bayes_model)
 #>            t1          t2    i2.pair    i2.cons incons.p
 #> 1 the_Butcher   the_Great  0.0000000  0.0000000       NA
 #> 2   the_Great  the_Little         NA         NA       NA
-#> 3   the_Great the_Younger 89.6044172 89.6045299       NA
-#> 4      Global           -  0.7921079  0.7922075       NA
+#> 3   the_Great the_Younger 88.4612729 88.3868525       NA
+#> 4      Global           -  0.7753509  0.7723764       NA
 ```

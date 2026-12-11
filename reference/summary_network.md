@@ -60,7 +60,7 @@ configured_data <- readRDS(configured_data_path)
 summary_network(configured_data = configured_data,
                 style = "netgraph")
 #> <?xml version="1.0" encoding="UTF-8"?>
-#> <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="122 55 340 238">
+#> <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="117 55 351 239">
 #>   <g class="svglite">
 #>     <defs>
 #>       <style type="text/css"><![CDATA[
@@ -95,37 +95,37 @@ summary_network(configured_data = configured_data,
 #>       <circle cx="188.64" cy="172.80" r="3.60" style="stroke-width: 0.75; fill: #000000;"/>
 #>       <circle cx="284.40" cy="268.56" r="3.60" style="stroke-width: 0.75; fill: #000000;"/>
 #>       <circle cx="380.16" cy="172.80" r="3.60" style="stroke-width: 0.75; fill: #000000;"/>
-#>       <text x="288.09" y="73.36" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="64.69px" lengthAdjust="spacingAndGlyphs">the_Butcher</text>
-#>       <text x="184.96" y="169.11" text-anchor="end" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="53.34px" lengthAdjust="spacingAndGlyphs">the_Great</text>
-#>       <text x="280.71" y="280.50" text-anchor="end" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="48.69px" lengthAdjust="spacingAndGlyphs">the_Little</text>
-#>       <text x="383.84" y="184.75" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="67.61px" lengthAdjust="spacingAndGlyphs">the_Younger</text>
-#>       <text x="230.38" y="135.23" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="229.82" y="134.99" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="229.25" y="135.23" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="229.02" y="135.81" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="229.25" y="136.40" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="229.82" y="136.64" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="230.38" y="136.40" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="230.62" y="135.81" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="229.82" y="135.81" text-anchor="middle" style="font-size: 12.00px;fill: #228B22; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="243.79" y="230.93" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="243.22" y="230.69" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="242.66" y="230.93" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="242.42" y="231.51" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="242.66" y="232.09" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="243.22" y="232.34" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="243.79" y="232.09" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="244.02" y="231.51" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="243.22" y="231.51" text-anchor="middle" style="font-size: 12.00px;fill: #228B22; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="298.37" y="176.41" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="297.81" y="176.16" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="297.24" y="176.41" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="297.01" y="176.99" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="297.24" y="177.57" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="297.81" y="177.82" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="298.37" y="177.57" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="298.61" y="176.99" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="297.81" y="176.99" text-anchor="middle" style="font-size: 12.00px;fill: #228B22; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="288.09" y="73.36" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="72.78px" lengthAdjust="spacingAndGlyphs">the_Butcher</text>
+#>       <text x="184.96" y="169.11" text-anchor="end" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="59.12px" lengthAdjust="spacingAndGlyphs">the_Great</text>
+#>       <text x="280.71" y="280.99" text-anchor="end" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="55.84px" lengthAdjust="spacingAndGlyphs">the_Little</text>
+#>       <text x="383.84" y="185.23" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="73.95px" lengthAdjust="spacingAndGlyphs">the_Younger</text>
+#>       <text x="230.40" y="135.46" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="229.82" y="135.20" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="229.24" y="135.46" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="229.00" y="136.08" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="229.24" y="136.70" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="229.82" y="136.95" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="230.40" y="136.70" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="230.64" y="136.08" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="229.82" y="136.08" text-anchor="middle" style="font-size: 12.00px;fill: #228B22; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="243.80" y="231.14" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="243.22" y="230.88" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="242.64" y="231.14" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="242.40" y="231.76" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="242.64" y="232.37" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="243.22" y="232.63" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="243.80" y="232.37" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="244.04" y="231.76" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="243.22" y="231.76" text-anchor="middle" style="font-size: 12.00px;fill: #228B22; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="298.39" y="176.63" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="297.81" y="176.38" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="297.23" y="176.63" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="296.99" y="177.25" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="297.23" y="177.87" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="297.81" y="178.13" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="298.39" y="177.87" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="298.63" y="177.25" text-anchor="middle" style="font-size: 12.00px;fill: #FFFFFF; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="297.81" y="177.25" text-anchor="middle" style="font-size: 12.00px;fill: #228B22; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
 #>     </g>
 #>   </g>
 #> </svg>

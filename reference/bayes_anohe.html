@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">metainsight</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">7.2.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">7.2.1</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -41,7 +41,7 @@
 
     <div class="section level2">
     <h2 id="ref-usage">Usage<a class="anchor" aria-label="anchor" href="#ref-usage"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span><span class="fu">bayes_anohe</span><span class="op">(</span><span class="va">model</span>, logger <span class="op">=</span> <span class="cn">NULL</span><span class="op">)</span></span></code></pre></div>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span><span class="fu">bayes_anohe</span><span class="op">(</span><span class="va">model</span>, n_adapt <span class="op">=</span> <span class="fl">5000</span>, n_iter <span class="op">=</span> <span class="fl">20000</span>, logger <span class="op">=</span> <span class="cn">NULL</span><span class="op">)</span></span></code></pre></div>
     </div>
 
     <div class="section level2">
@@ -50,6 +50,16 @@
 
 <dl><dt id="arg-model">model<a class="anchor" aria-label="anchor" href="#arg-model"></a></dt>
 <dd><p>list. Object created by <code><a href="bayes_model.html">bayes_model()</a></code></p></dd>
+
+
+<dt id="arg-n-adapt">n_adapt<a class="anchor" aria-label="anchor" href="#arg-n-adapt"></a></dt>
+<dd><p>numeric. Number of adaptation iterations for each of the
+models fitted by <code><a href="https://rdrr.io/pkg/gemtc/man/mtc.anohe.html" class="external-link">gemtc::mtc.anohe()</a></code>. Default 5000.</p></dd>
+
+
+<dt id="arg-n-iter">n_iter<a class="anchor" aria-label="anchor" href="#arg-n-iter"></a></dt>
+<dd><p>numeric. Number of iterations for each of the models fitted by
+<code><a href="https://rdrr.io/pkg/gemtc/man/mtc.anohe.html" class="external-link">gemtc::mtc.anohe()</a></code>. Default 20000.</p></dd>
 
 
 <dt id="arg-logger">logger<a class="anchor" aria-label="anchor" href="#arg-logger"></a></dt>
@@ -72,7 +82,11 @@ shiny, otherwise leave the default <code>NULL</code></p></dd>
 <span class="r-in"><span>                                  n_adapt <span class="op">=</span> <span class="fl">100</span>,</span></span>
 <span class="r-in"><span>                                  n_iter <span class="op">=</span> <span class="fl">100</span><span class="op">)</span></span></span>
 <span class="r-in"><span></span></span>
-<span class="r-in"><span><span class="fu">bayes_anohe</span><span class="op">(</span>model <span class="op">=</span> <span class="va">fitted_bayes_model</span><span class="op">)</span></span></span>
+<span class="r-in"><span><span class="co"># n_adapt and n_iter are set low to run quickly, but should be left as the</span></span></span>
+<span class="r-in"><span><span class="co"># default values in real use</span></span></span>
+<span class="r-in"><span><span class="fu">bayes_anohe</span><span class="op">(</span>model <span class="op">=</span> <span class="va">fitted_bayes_model</span>,</span></span>
+<span class="r-in"><span>            n_adapt <span class="op">=</span> <span class="fl">100</span>,</span></span>
+<span class="r-in"><span>            n_iter <span class="op">=</span> <span class="fl">100</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Compiling model graph</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    Resolving undeclared variables</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    Allocating nodes</span>
@@ -106,8 +120,8 @@ shiny, otherwise leave the default <code>NULL</code></p></dd>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            t1          t2    i2.pair    i2.cons incons.p</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 1 the_Butcher   the_Great  0.0000000  0.0000000       NA</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 2   the_Great  the_Little         NA         NA       NA</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3   the_Great the_Younger 89.6044172 89.6045299       NA</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4      Global           -  0.7921079  0.7922075       NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3   the_Great the_Younger 88.4612729 88.3868525       NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4      Global           -  0.7753509  0.7723764       NA</span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

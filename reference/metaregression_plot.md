@@ -190,77 +190,77 @@ metaregression_plot(model = fitted_baseline_model,
 #>       <rect x="0.00" y="0.00000000000011" width="1152.00" height="792.00" style="stroke-width: 1.07; stroke: #FFFFFF; fill: #FFFFFF;"/>
 #>     </g>
 #>     <defs>
-#>       <clipPath id="cpNzYuMjl8MTE0MS4wNHwxMC45Nnw3NTAuMDk=">
-#>         <rect x="76.29" y="10.96" width="1064.75" height="739.13"/>
+#>       <clipPath id="cpODEuMjR8MTE0MS4wNHwxMC45Nnw3NDkuMDE=">
+#>         <rect x="81.24" y="10.96" width="1059.80" height="738.05"/>
 #>       </clipPath>
 #>     </defs>
-#>     <g clip-path="url(#cpNzYuMjl8MTE0MS4wNHwxMC45Nnw3NTAuMDk=)">
+#>     <g clip-path="url(#cpODEuMjR8MTE0MS4wNHwxMC45Nnw3NDkuMDE=)">
 #> </g>
 #>     <g clip-path="url(#cpMC4wMHwxMTUyLjAwfDAuMDB8NzkyLjAw)">
 #> </g>
 #>     <defs>
-#>       <clipPath id="cpNS40OHwxMTQ2LjUyfDUuNDh8MTYyLjA3">
-#>         <rect x="5.48" y="5.48" width="1141.04" height="156.59"/>
+#>       <clipPath id="cpNS40OHwxMTQ2LjUyfDUuNDh8MTYxLjg2">
+#>         <rect x="5.48" y="5.48" width="1141.04" height="156.38"/>
 #>       </clipPath>
 #>     </defs>
-#>     <g clip-path="url(#cpNS40OHwxMTQ2LjUyfDUuNDh8MTYyLjA3)">
-#>       <rect x="5.48" y="5.48" width="1141.04" height="156.59" style="stroke-width: 1.07; stroke: none; fill: #FFFFFF;"/>
+#>     <g clip-path="url(#cpNS40OHwxMTQ2LjUyfDUuNDh8MTYxLjg2)">
+#>       <rect x="5.48" y="5.48" width="1141.04" height="156.38" style="stroke-width: 1.07; stroke: none; fill: #FFFFFF;"/>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHwxMTUyLjAwfDAuMDB8NzkyLjAw)">
 #> </g>
 #>     <defs>
-#>       <clipPath id="cpNS40OHwxMTQ2LjUyfDE2Mi4wN3w3ODYuNTI=">
-#>         <rect x="5.48" y="162.07" width="1141.04" height="624.45"/>
+#>       <clipPath id="cpNS40OHwxMTQ2LjUyfDE2MS44Nnw3ODYuNTI=">
+#>         <rect x="5.48" y="161.86" width="1141.04" height="624.66"/>
 #>       </clipPath>
 #>     </defs>
-#>     <g clip-path="url(#cpNS40OHwxMTQ2LjUyfDE2Mi4wN3w3ODYuNTI=)">
-#>       <rect x="5.48" y="162.07" width="1141.04" height="624.45" style="stroke-width: 1.07; stroke: none; fill: #FFFFFF;"/>
+#>     <g clip-path="url(#cpNS40OHwxMTQ2LjUyfDE2MS44Nnw3ODYuNTI=)">
+#>       <rect x="5.48" y="161.86" width="1141.04" height="624.66" style="stroke-width: 1.07; stroke: none; fill: #FFFFFF;"/>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHwxMTUyLjAwfDAuMDB8NzkyLjAw)">
 #> </g>
 #>     <defs>
-#>       <clipPath id="cpNzYuMjl8MTE0MS4wNHwxMC45NnwxNTYuNTk=">
-#>         <rect x="76.29" y="10.96" width="1064.75" height="145.63"/>
+#>       <clipPath id="cpODEuMjR8MTE0MS4wNHwxMC45NnwxNTYuMzg=">
+#>         <rect x="81.24" y="10.96" width="1059.80" height="145.42"/>
 #>       </clipPath>
 #>     </defs>
-#>     <g clip-path="url(#cpNzYuMjl8MTE0MS4wNHwxMC45NnwxNTYuNTk=)">
-#>       <rect x="76.29" y="10.96" width="1064.75" height="145.63" style="stroke-width: 4.27; stroke: #777777;"/>
+#>     <g clip-path="url(#cpODEuMjR8MTE0MS4wNHwxMC45NnwxNTYuMzg=)">
+#>       <rect x="81.24" y="10.96" width="1059.80" height="145.42" style="stroke-width: 4.27; stroke: #777777;"/>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHwxMTUyLjAwfDAuMDB8NzkyLjAw)">
-#>       <text transform="translate(20.59,83.78) rotate(-90)" text-anchor="middle" style="font-size: 14.00px; font-family: &quot;Liberation Sans&quot;;" textLength="45.89px" lengthAdjust="spacingAndGlyphs">Indirect</text>
-#>       <text transform="translate(35.71,83.78) rotate(-90)" text-anchor="middle" style="font-size: 14.00px; font-family: &quot;Liberation Sans&quot;;" textLength="57.58px" lengthAdjust="spacingAndGlyphs">Evidence</text>
+#>       <text transform="translate(21.16,83.67) rotate(-90.00)" text-anchor="middle" style="font-size: 14.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="53.02px" lengthAdjust="spacingAndGlyphs">Indirect</text>
+#>       <text transform="translate(36.28,83.67) rotate(-90.00)" text-anchor="middle" style="font-size: 14.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="63.70px" lengthAdjust="spacingAndGlyphs">Evidence</text>
 #>     </g>
 #>     <defs>
-#>       <clipPath id="cpNzYuMjl8MTE0MS4wNHwxNjcuNTV8NzUwLjA5">
-#>         <rect x="76.29" y="167.55" width="1064.75" height="582.54"/>
+#>       <clipPath id="cpODEuMjR8MTE0MS4wNHwxNjcuMzR8NzQ5LjAx">
+#>         <rect x="81.24" y="167.34" width="1059.80" height="581.68"/>
 #>       </clipPath>
 #>     </defs>
-#>     <g clip-path="url(#cpNzYuMjl8MTE0MS4wNHwxNjcuNTV8NzUwLjA5)">
-#>       <circle cx="1055.74" cy="194.03" r="11.73" style="stroke-width: 2.13; stroke: #BB0000;"/>
-#>       <circle cx="317.61" cy="723.61" r="11.73" style="stroke-width: 2.13; stroke: #BBA000;"/>
-#>       <circle cx="502.14" cy="194.03" r="11.73" style="stroke-width: 2.13; stroke: #BBA000;"/>
-#>       <line x1="1055.74" y1="371.43" x2="1055.74" y2="371.43" style="stroke-width: 2.56; stroke: #BB0000; stroke-linecap: butt;"/>
-#>       <line x1="317.61" y1="597.50" x2="502.14" y2="326.12" style="stroke-width: 2.56; stroke: #BBA000; stroke-linecap: butt;"/>
-#>       <rect x="76.29" y="167.55" width="1064.75" height="582.54" style="stroke-width: 4.27; stroke: #777777;"/>
+#>     <g clip-path="url(#cpODEuMjR8MTE0MS4wNHwxNjcuMzR8NzQ5LjAx)">
+#>       <circle cx="1056.13" cy="193.78" r="11.73" style="stroke-width: 2.13; stroke: #BB0000;"/>
+#>       <circle cx="321.43" cy="722.57" r="11.73" style="stroke-width: 2.13; stroke: #BBA000;"/>
+#>       <circle cx="505.11" cy="193.78" r="11.73" style="stroke-width: 2.13; stroke: #BBA000;"/>
+#>       <line x1="1056.13" y1="370.91" x2="1056.13" y2="370.91" style="stroke-width: 2.56; stroke: #BB0000; stroke-linecap: butt;"/>
+#>       <line x1="321.43" y1="596.64" x2="505.11" y2="325.67" style="stroke-width: 2.56; stroke: #BBA000; stroke-linecap: butt;"/>
+#>       <rect x="81.24" y="167.34" width="1059.80" height="581.68" style="stroke-width: 4.27; stroke: #777777;"/>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHwxMTUyLjAwfDAuMDB8NzkyLjAw)">
-#>       <text x="71.36" y="655.53" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="29.12px" lengthAdjust="spacingAndGlyphs">11.25</text>
-#>       <text x="71.36" y="535.17" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="29.12px" lengthAdjust="spacingAndGlyphs">11.50</text>
-#>       <text x="71.36" y="414.81" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="29.12px" lengthAdjust="spacingAndGlyphs">11.75</text>
-#>       <text x="71.36" y="294.45" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="30.02px" lengthAdjust="spacingAndGlyphs">12.00</text>
-#>       <text x="71.36" y="174.09" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="30.02px" lengthAdjust="spacingAndGlyphs">12.25</text>
-#>       <text x="133.08" y="763.28" text-anchor="middle" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">0</text>
-#>       <text x="468.59" y="763.28" text-anchor="middle" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">2</text>
-#>       <text x="804.10" y="763.28" text-anchor="middle" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">4</text>
-#>       <text x="1139.62" y="763.28" text-anchor="middle" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Liberation Sans&quot;;" textLength="6.67px" lengthAdjust="spacingAndGlyphs">6</text>
-#>       <text x="608.67" y="778.14" text-anchor="middle" style="font-size: 14.00px; font-family: &quot;Liberation Sans&quot;;" textLength="98.55px" lengthAdjust="spacingAndGlyphs">Covariate Value</text>
-#>       <text transform="translate(20.59,458.82) rotate(-90)" text-anchor="middle" style="font-size: 14.00px; font-family: &quot;Liberation Sans&quot;;" textLength="205.09px" lengthAdjust="spacingAndGlyphs">Relative Effect vs the Great (MD)</text>
-#>       <rect x="1031.63" y="676.60" width="98.76" height="61.84" style="stroke-width: 1.07; fill: #FFFFFF; fill-opacity: 0.67;"/>
-#>       <text x="1037.61" y="691.28" style="font-size: 11.00px; font-family: &quot;Liberation Sans&quot;;" textLength="49.75px" lengthAdjust="spacingAndGlyphs">Treatment</text>
-#>       <line x1="1039.34" y1="706.54" x2="1053.16" y2="706.54" style="stroke-width: 2.56; stroke: #BB0000; stroke-linecap: butt;"/>
-#>       <line x1="1039.34" y1="723.82" x2="1053.16" y2="723.82" style="stroke-width: 2.56; stroke: #BBA000; stroke-linecap: butt;"/>
-#>       <text x="1060.37" y="710.67" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="45.34px" lengthAdjust="spacingAndGlyphs">the Little</text>
-#>       <text x="1060.37" y="727.95" style="font-size: 12.00px; font-family: &quot;Liberation Sans&quot;;" textLength="64.05px" lengthAdjust="spacingAndGlyphs">the Younger</text>
+#>       <text x="76.30" y="654.84" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">11.25</text>
+#>       <text x="76.30" y="534.66" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">11.50</text>
+#>       <text x="76.30" y="414.48" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">11.75</text>
+#>       <text x="76.30" y="294.30" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">12.00</text>
+#>       <text x="76.30" y="174.11" text-anchor="end" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="34.38px" lengthAdjust="spacingAndGlyphs">12.25</text>
+#>       <text x="137.76" y="762.69" text-anchor="middle" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="471.71" y="762.69" text-anchor="middle" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">2</text>
+#>       <text x="805.67" y="762.69" text-anchor="middle" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">4</text>
+#>       <text x="1139.62" y="762.69" text-anchor="middle" style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;DejaVu Sans&quot;;" textLength="7.64px" lengthAdjust="spacingAndGlyphs">6</text>
+#>       <text x="611.14" y="778.13" text-anchor="middle" style="font-size: 14.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="110.41px" lengthAdjust="spacingAndGlyphs">Covariate Value</text>
+#>       <text transform="translate(21.16,458.17) rotate(-90.00)" text-anchor="middle" style="font-size: 14.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="230.30px" lengthAdjust="spacingAndGlyphs">Relative Effect vs the Great (MD)</text>
+#>       <rect x="1023.96" y="675.07" width="106.48" height="62.31" style="stroke-width: 1.07; fill: #FFFFFF; fill-opacity: 0.67;"/>
+#>       <text x="1029.94" y="690.22" style="font-size: 11.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="55.97px" lengthAdjust="spacingAndGlyphs">Treatment</text>
+#>       <line x1="1031.67" y1="705.48" x2="1045.49" y2="705.48" style="stroke-width: 2.56; stroke: #BB0000; stroke-linecap: butt;"/>
+#>       <line x1="1031.67" y1="722.76" x2="1045.49" y2="722.76" style="stroke-width: 2.56; stroke: #BBA000; stroke-linecap: butt;"/>
+#>       <text x="1052.70" y="709.86" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="53.66px" lengthAdjust="spacingAndGlyphs">the Little</text>
+#>       <text x="1052.70" y="727.14" style="font-size: 12.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="71.77px" lengthAdjust="spacingAndGlyphs">the Younger</text>
 #>     </g>
 #>   </g>
 #> </svg>

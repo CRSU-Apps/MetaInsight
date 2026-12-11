@@ -92,8 +92,8 @@ freq_summary(configured_data = configured_data)
 #>     <g clip-path="url(#cpMi4zOHwxNzcuNjJ8MjAuOTF8MTc5LjUy)">
 #>       <rect x="2.38" y="20.91" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #F2F2F2;"/>
 #>       <rect x="2.38" y="20.91" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="90.00" y="55.82" text-anchor="middle" style="font-size: 13.24px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="61.78px" lengthAdjust="spacingAndGlyphs">the_Great</text>
-#>       <text x="94.87" y="106.92" text-anchor="middle" style="font-size: 11.92px; font-family: &quot;Liberation Sans&quot;;" textLength="48.00px" lengthAdjust="spacingAndGlyphs">Rank = 1</text>
+#>       <text x="90.00" y="56.09" text-anchor="middle" style="font-size: 13.24px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="72.97px" lengthAdjust="spacingAndGlyphs">the_Great</text>
+#>       <text x="94.87" y="107.11" text-anchor="middle" style="font-size: 11.92px; font-family: &quot;DejaVu Sans&quot;;" textLength="54.84px" lengthAdjust="spacingAndGlyphs">Rank = 1</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="2.38,179.52 177.62,179.52 177.62,20.91 2.38,20.91 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -197,10 +197,10 @@ freq_summary(configured_data = configured_data)
 #>       <line x1="57.55" y1="669.63" x2="57.55" y2="677.56" style="stroke-width: 0.75;"/>
 #>       <line x1="98.11" y1="669.63" x2="98.11" y2="677.56" style="stroke-width: 0.75;"/>
 #>       <line x1="138.68" y1="669.63" x2="138.68" y2="677.56" style="stroke-width: 0.75;"/>
-#>       <text x="16.98" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="6.86px" lengthAdjust="spacingAndGlyphs">-15</text>
-#>       <text x="57.55" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="6.86px" lengthAdjust="spacingAndGlyphs">-10</text>
-#>       <text x="98.11" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="4.22px" lengthAdjust="spacingAndGlyphs">-5</text>
-#>       <text x="138.68" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="2.64px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="16.98" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="7.75px" lengthAdjust="spacingAndGlyphs">-15</text>
+#>       <text x="57.55" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="7.75px" lengthAdjust="spacingAndGlyphs">-10</text>
+#>       <text x="98.11" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="4.73px" lengthAdjust="spacingAndGlyphs">-5</text>
+#>       <text x="138.68" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="3.02px" lengthAdjust="spacingAndGlyphs">0</text>
 #>       <polygon points="2.38,669.63 177.62,669.63 177.62,511.01 2.38,511.01 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
 #>     </g>
 #>     <defs>
@@ -219,10 +219,10 @@ freq_summary(configured_data = configured_data)
 #> </g>
 #>     <g clip-path="url(#cpMTgyLjM4fDM1Ny42MnwyMC45MXwxNzkuNTI=)">
 #>       <rect x="182.38" y="20.91" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="270.00" y="56.09" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="38.70px" lengthAdjust="spacingAndGlyphs">-11.66</text>
-#>       <text x="270.00" y="79.37" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="108.31px" lengthAdjust="spacingAndGlyphs">(-12.39 to -10.92)</text>
-#>       <text x="270.00" y="129.53" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="38.70px" lengthAdjust="spacingAndGlyphs">-11.66</text>
-#>       <text x="270.00" y="152.80" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="108.31px" lengthAdjust="spacingAndGlyphs">(-12.39 to -10.92)</text>
+#>       <text x="270.00" y="56.37" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.20px" lengthAdjust="spacingAndGlyphs">-11.66</text>
+#>       <text x="270.00" y="80.14" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.33px" lengthAdjust="spacingAndGlyphs">(-12.39 to -10.92)</text>
+#>       <text x="270.00" y="129.80" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="45.20px" lengthAdjust="spacingAndGlyphs">-11.66</text>
+#>       <text x="270.00" y="153.57" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="124.33px" lengthAdjust="spacingAndGlyphs">(-12.39 to -10.92)</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="182.38,179.52 357.62,179.52 357.62,20.91 182.38,20.91 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -244,8 +244,8 @@ freq_summary(configured_data = configured_data)
 #>     <g clip-path="url(#cpMTgyLjM4fDM1Ny42MnwxODQuMjh8MzQyLjg5)">
 #>       <rect x="182.38" y="184.28" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #F2F2F2;"/>
 #>       <rect x="182.38" y="184.28" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="270.00" y="219.18" text-anchor="middle" style="font-size: 13.24px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="79.88px" lengthAdjust="spacingAndGlyphs">the_Younger</text>
-#>       <text x="274.87" y="270.29" text-anchor="middle" style="font-size: 11.92px; font-family: &quot;Liberation Sans&quot;;" textLength="48.00px" lengthAdjust="spacingAndGlyphs">Rank = 2</text>
+#>       <text x="270.00" y="219.45" text-anchor="middle" style="font-size: 13.24px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="92.61px" lengthAdjust="spacingAndGlyphs">the_Younger</text>
+#>       <text x="274.87" y="270.47" text-anchor="middle" style="font-size: 11.92px; font-family: &quot;DejaVu Sans&quot;;" textLength="54.84px" lengthAdjust="spacingAndGlyphs">Rank = 2</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="182.38,342.89 357.62,342.89 357.62,184.28 182.38,184.28 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -309,10 +309,10 @@ freq_summary(configured_data = configured_data)
 #>       <line x1="237.55" y1="669.63" x2="237.55" y2="677.56" style="stroke-width: 0.75;"/>
 #>       <line x1="278.11" y1="669.63" x2="278.11" y2="677.56" style="stroke-width: 0.75;"/>
 #>       <line x1="318.68" y1="669.63" x2="318.68" y2="677.56" style="stroke-width: 0.75;"/>
-#>       <text x="196.98" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="6.86px" lengthAdjust="spacingAndGlyphs">-15</text>
-#>       <text x="237.55" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="6.86px" lengthAdjust="spacingAndGlyphs">-10</text>
-#>       <text x="278.11" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="4.22px" lengthAdjust="spacingAndGlyphs">-5</text>
-#>       <text x="318.68" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="2.64px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="196.98" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="7.75px" lengthAdjust="spacingAndGlyphs">-15</text>
+#>       <text x="237.55" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="7.75px" lengthAdjust="spacingAndGlyphs">-10</text>
+#>       <text x="278.11" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="4.73px" lengthAdjust="spacingAndGlyphs">-5</text>
+#>       <text x="318.68" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="3.02px" lengthAdjust="spacingAndGlyphs">0</text>
 #>       <polygon points="182.38,669.63 357.62,669.63 357.62,511.01 182.38,511.01 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
 #>     </g>
 #>     <defs>
@@ -331,10 +331,10 @@ freq_summary(configured_data = configured_data)
 #> </g>
 #>     <g clip-path="url(#cpMzYyLjM4fDUzNy42MnwyMC45MXwxNzkuNTI=)">
 #>       <rect x="362.38" y="20.91" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #F2F2F2;"/>
-#>       <text x="450.00" y="56.09" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="39.75px" lengthAdjust="spacingAndGlyphs">-12.20</text>
-#>       <text x="450.00" y="79.37" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="107.27px" lengthAdjust="spacingAndGlyphs">(-13.22 to -11.18)</text>
-#>       <text x="450.00" y="129.53" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="39.75px" lengthAdjust="spacingAndGlyphs">-12.20</text>
-#>       <text x="450.00" y="152.80" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="107.27px" lengthAdjust="spacingAndGlyphs">(-13.22 to -11.18)</text>
+#>       <text x="450.00" y="56.37" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.20px" lengthAdjust="spacingAndGlyphs">-12.20</text>
+#>       <text x="450.00" y="80.14" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.33px" lengthAdjust="spacingAndGlyphs">(-13.22 to -11.18)</text>
+#>       <text x="450.00" y="129.80" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="45.20px" lengthAdjust="spacingAndGlyphs">-12.20</text>
+#>       <text x="450.00" y="153.57" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="124.33px" lengthAdjust="spacingAndGlyphs">(-13.22 to -11.18)</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="362.38,179.52 537.62,179.52 537.62,20.91 362.38,20.91 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -355,9 +355,9 @@ freq_summary(configured_data = configured_data)
 #> </g>
 #>     <g clip-path="url(#cpMzYyLjM4fDUzNy42MnwxODQuMjh8MzQyLjg5)">
 #>       <rect x="362.38" y="184.28" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="450.00" y="219.46" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="31.95px" lengthAdjust="spacingAndGlyphs">-0.54</text>
-#>       <text x="450.00" y="242.74" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="88.05px" lengthAdjust="spacingAndGlyphs">(-1.80 to 0.71)</text>
-#>       <text x="450.00" y="292.89" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="19.50px" lengthAdjust="spacingAndGlyphs">NA</text>
+#>       <text x="450.00" y="219.74" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="36.28px" lengthAdjust="spacingAndGlyphs">-0.54</text>
+#>       <text x="450.00" y="243.51" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="101.42px" lengthAdjust="spacingAndGlyphs">(-1.80 to 0.71)</text>
+#>       <text x="450.00" y="293.18" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="20.09px" lengthAdjust="spacingAndGlyphs">NA</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="362.38,342.89 537.62,342.89 537.62,184.28 362.38,184.28 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -379,8 +379,8 @@ freq_summary(configured_data = configured_data)
 #>     <g clip-path="url(#cpMzYyLjM4fDUzNy42MnwzNDcuNjR8NTA2LjI2)">
 #>       <rect x="362.38" y="347.64" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #F2F2F2;"/>
 #>       <rect x="362.38" y="347.64" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="450.00" y="382.55" text-anchor="middle" style="font-size: 13.24px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="58.80px" lengthAdjust="spacingAndGlyphs">the_Little</text>
-#>       <text x="454.87" y="433.66" text-anchor="middle" style="font-size: 11.92px; font-family: &quot;Liberation Sans&quot;;" textLength="48.00px" lengthAdjust="spacingAndGlyphs">Rank = 3</text>
+#>       <text x="450.00" y="382.82" text-anchor="middle" style="font-size: 13.24px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="70.47px" lengthAdjust="spacingAndGlyphs">the_Little</text>
+#>       <text x="454.87" y="433.84" text-anchor="middle" style="font-size: 11.92px; font-family: &quot;DejaVu Sans&quot;;" textLength="54.84px" lengthAdjust="spacingAndGlyphs">Rank = 3</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="362.38,506.26 537.62,506.26 537.62,347.64 362.38,347.64 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -416,10 +416,10 @@ freq_summary(configured_data = configured_data)
 #>       <line x1="417.55" y1="669.63" x2="417.55" y2="677.56" style="stroke-width: 0.75;"/>
 #>       <line x1="458.11" y1="669.63" x2="458.11" y2="677.56" style="stroke-width: 0.75;"/>
 #>       <line x1="498.68" y1="669.63" x2="498.68" y2="677.56" style="stroke-width: 0.75;"/>
-#>       <text x="376.98" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="6.86px" lengthAdjust="spacingAndGlyphs">-15</text>
-#>       <text x="417.55" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="6.86px" lengthAdjust="spacingAndGlyphs">-10</text>
-#>       <text x="458.11" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="4.22px" lengthAdjust="spacingAndGlyphs">-5</text>
-#>       <text x="498.68" y="683.47" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;Liberation Sans&quot;;" textLength="2.64px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="376.98" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="7.75px" lengthAdjust="spacingAndGlyphs">-15</text>
+#>       <text x="417.55" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="7.75px" lengthAdjust="spacingAndGlyphs">-10</text>
+#>       <text x="458.11" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="4.73px" lengthAdjust="spacingAndGlyphs">-5</text>
+#>       <text x="498.68" y="683.27" text-anchor="middle" style="font-size: 4.75px; font-family: &quot;DejaVu Sans&quot;;" textLength="3.02px" lengthAdjust="spacingAndGlyphs">0</text>
 #>       <polygon points="362.38,669.63 537.62,669.63 537.62,511.01 362.38,511.01 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
 #>     </g>
 #>     <defs>
@@ -438,10 +438,10 @@ freq_summary(configured_data = configured_data)
 #> </g>
 #>     <g clip-path="url(#cpNTQyLjM4fDcxNy42MnwyMC45MXwxNzkuNTI=)">
 #>       <rect x="542.38" y="20.91" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="630.00" y="56.09" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="39.75px" lengthAdjust="spacingAndGlyphs">-12.20</text>
-#>       <text x="630.00" y="79.37" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="107.27px" lengthAdjust="spacingAndGlyphs">(-12.93 to -11.47)</text>
-#>       <text x="630.00" y="129.53" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="39.75px" lengthAdjust="spacingAndGlyphs">-12.20</text>
-#>       <text x="630.00" y="152.80" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="107.27px" lengthAdjust="spacingAndGlyphs">(-12.93 to -11.47)</text>
+#>       <text x="630.00" y="56.37" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="45.20px" lengthAdjust="spacingAndGlyphs">-12.20</text>
+#>       <text x="630.00" y="80.14" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="124.33px" lengthAdjust="spacingAndGlyphs">(-12.93 to -11.47)</text>
+#>       <text x="630.00" y="129.80" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="45.20px" lengthAdjust="spacingAndGlyphs">-12.20</text>
+#>       <text x="630.00" y="153.57" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="124.33px" lengthAdjust="spacingAndGlyphs">(-12.93 to -11.47)</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="542.38,179.52 717.62,179.52 717.62,20.91 542.38,20.91 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -462,9 +462,9 @@ freq_summary(configured_data = configured_data)
 #> </g>
 #>     <g clip-path="url(#cpNTQyLjM4fDcxNy42MnwxODQuMjh8MzQyLjg5)">
 #>       <rect x="542.38" y="184.28" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #F2F2F2;"/>
-#>       <text x="630.00" y="219.46" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="31.95px" lengthAdjust="spacingAndGlyphs">-0.54</text>
-#>       <text x="630.00" y="242.74" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="88.05px" lengthAdjust="spacingAndGlyphs">(-1.58 to 0.49)</text>
-#>       <text x="630.00" y="292.89" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="19.50px" lengthAdjust="spacingAndGlyphs">NA</text>
+#>       <text x="630.00" y="219.74" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="36.28px" lengthAdjust="spacingAndGlyphs">-0.54</text>
+#>       <text x="630.00" y="243.51" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="101.42px" lengthAdjust="spacingAndGlyphs">(-1.58 to 0.49)</text>
+#>       <text x="630.00" y="293.18" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="20.09px" lengthAdjust="spacingAndGlyphs">NA</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="542.38,342.89 717.62,342.89 717.62,184.28 542.38,184.28 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -485,9 +485,9 @@ freq_summary(configured_data = configured_data)
 #> </g>
 #>     <g clip-path="url(#cpNTQyLjM4fDcxNy42MnwzNDcuNjR8NTA2LjI2)">
 #>       <rect x="542.38" y="347.64" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="630.00" y="382.83" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="27.28px" lengthAdjust="spacingAndGlyphs">0.00</text>
-#>       <text x="630.00" y="406.10" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;Liberation Sans&quot;;" textLength="88.05px" lengthAdjust="spacingAndGlyphs">(-1.25 to 1.25)</text>
-#>       <text x="630.00" y="456.26" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;Liberation Sans&quot;;" textLength="19.50px" lengthAdjust="spacingAndGlyphs">NA</text>
+#>       <text x="630.00" y="383.11" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="31.22px" lengthAdjust="spacingAndGlyphs">0.00</text>
+#>       <text x="630.00" y="406.87" text-anchor="middle" style="font-size: 14.03px; font-family: &quot;DejaVu Sans&quot;;" textLength="101.42px" lengthAdjust="spacingAndGlyphs">(-1.25 to 1.25)</text>
+#>       <text x="630.00" y="456.55" text-anchor="middle" style="font-size: 14.03px;fill: #8C8C8C; font-family: &quot;DejaVu Sans&quot;;" textLength="20.09px" lengthAdjust="spacingAndGlyphs">NA</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="542.38,506.26 717.62,506.26 717.62,347.64 542.38,347.64 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -509,8 +509,8 @@ freq_summary(configured_data = configured_data)
 #>     <g clip-path="url(#cpNTQyLjM4fDcxNy42Mnw1MTEuMDF8NjY5LjYz)">
 #>       <rect x="542.38" y="511.01" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #F2F2F2;"/>
 #>       <rect x="542.38" y="511.01" width="175.25" height="158.62" style="stroke-width: 0.75; fill: #FFFFFF;"/>
-#>       <text x="630.00" y="541.37" text-anchor="middle" style="font-size: 13.24px; font-weight: bold; font-family: &quot;Liberation Sans&quot;;" textLength="77.20px" lengthAdjust="spacingAndGlyphs">the_Butcher</text>
-#>       <text x="634.87" y="597.03" text-anchor="middle" style="font-size: 11.92px; font-family: &quot;Liberation Sans&quot;;" textLength="48.00px" lengthAdjust="spacingAndGlyphs">Rank = 4</text>
+#>       <text x="630.00" y="541.37" text-anchor="middle" style="font-size: 13.24px; font-weight: bold; font-family: &quot;DejaVu Sans&quot;;" textLength="89.95px" lengthAdjust="spacingAndGlyphs">the_Butcher</text>
+#>       <text x="634.87" y="597.21" text-anchor="middle" style="font-size: 11.92px; font-family: &quot;DejaVu Sans&quot;;" textLength="54.84px" lengthAdjust="spacingAndGlyphs">Rank = 4</text>
 #>     </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
 #>       <polygon points="542.38,669.63 717.62,669.63 717.62,511.01 542.38,511.01 " style="stroke-width: 0.75; stroke: #D9D9D9;"/>
@@ -536,15 +536,15 @@ freq_summary(configured_data = configured_data)
 #>       <line x1="69.58" y1="170.97" x2="69.58" y2="174.81" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="118.97" y1="170.97" x2="118.97" y2="174.81" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="168.37" y1="170.97" x2="168.37" y2="174.81" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
-#>       <text x="20.18" y="180.48" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="168.37" y="180.48" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">4</text>
+#>       <text x="20.18" y="180.01" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="168.37" y="180.01" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">4</text>
 #>       <line x1="16.16" y1="168.13" x2="16.16" y2="97.00" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="16.16" y1="168.13" x2="11.55" y2="168.13" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="16.16" y1="132.56" x2="11.55" y2="132.56" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="16.16" y1="97.00" x2="11.55" y2="97.00" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
-#>       <text x="6.04" y="170.03" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">0</text>
-#>       <text x="5.12" y="134.47" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="7.69px" lengthAdjust="spacingAndGlyphs">0.5</text>
-#>       <text x="6.04" y="98.90" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="5.95" y="170.14" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="4.89" y="134.58" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="8.80px" lengthAdjust="spacingAndGlyphs">0.5</text>
+#>       <text x="5.95" y="99.02" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">1</text>
 #>     </g>
 #>     <defs>
 #>       <clipPath id="cpMTgwLjAwfDM2MC4wMHwyNTcuNTN8MzQ1Ljc0">
@@ -567,15 +567,15 @@ freq_summary(configured_data = configured_data)
 #>       <line x1="249.58" y1="334.34" x2="249.58" y2="338.18" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="298.97" y1="334.34" x2="298.97" y2="338.18" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="348.37" y1="334.34" x2="348.37" y2="338.18" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
-#>       <text x="200.18" y="343.84" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="348.37" y="343.84" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">4</text>
+#>       <text x="200.18" y="343.38" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="348.37" y="343.38" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">4</text>
 #>       <line x1="196.16" y1="331.49" x2="196.16" y2="260.37" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="196.16" y1="331.49" x2="191.55" y2="331.49" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="196.16" y1="295.93" x2="191.55" y2="295.93" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="196.16" y1="260.37" x2="191.55" y2="260.37" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
-#>       <text x="186.04" y="333.40" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">0</text>
-#>       <text x="185.12" y="297.83" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="7.69px" lengthAdjust="spacingAndGlyphs">0.5</text>
-#>       <text x="186.04" y="262.27" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="185.95" y="333.51" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="184.89" y="297.95" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="8.80px" lengthAdjust="spacingAndGlyphs">0.5</text>
+#>       <text x="185.95" y="262.39" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">1</text>
 #>     </g>
 #>     <defs>
 #>       <clipPath id="cpMzYwLjAwfDU0MC4wMHw0MjAuODl8NTA5LjEx">
@@ -598,15 +598,15 @@ freq_summary(configured_data = configured_data)
 #>       <line x1="429.58" y1="497.71" x2="429.58" y2="501.55" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="478.97" y1="497.71" x2="478.97" y2="501.55" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="528.37" y1="497.71" x2="528.37" y2="501.55" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
-#>       <text x="380.18" y="507.21" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="528.37" y="507.21" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">4</text>
+#>       <text x="380.18" y="506.75" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="528.37" y="506.75" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">4</text>
 #>       <line x1="376.16" y1="494.86" x2="376.16" y2="423.74" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="376.16" y1="494.86" x2="371.55" y2="494.86" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="376.16" y1="459.30" x2="371.55" y2="459.30" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="376.16" y1="423.74" x2="371.55" y2="423.74" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
-#>       <text x="366.04" y="496.76" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">0</text>
-#>       <text x="365.12" y="461.20" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="7.69px" lengthAdjust="spacingAndGlyphs">0.5</text>
-#>       <text x="366.04" y="425.64" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="365.95" y="496.88" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="364.89" y="461.32" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="8.80px" lengthAdjust="spacingAndGlyphs">0.5</text>
+#>       <text x="365.95" y="425.75" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">1</text>
 #>     </g>
 #>     <defs>
 #>       <clipPath id="cpNTQwLjAwfDcyMC4wMHw1ODQuMjZ8NjcyLjQ4">
@@ -629,22 +629,22 @@ freq_summary(configured_data = configured_data)
 #>       <line x1="609.58" y1="661.08" x2="609.58" y2="664.92" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="658.97" y1="661.08" x2="658.97" y2="664.92" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="708.37" y1="661.08" x2="708.37" y2="664.92" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
-#>       <text x="560.18" y="670.58" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">1</text>
-#>       <text x="708.37" y="670.58" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">4</text>
+#>       <text x="560.18" y="670.12" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="708.37" y="670.12" text-anchor="middle" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">4</text>
 #>       <line x1="556.16" y1="658.23" x2="556.16" y2="587.11" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="556.16" y1="658.23" x2="551.55" y2="658.23" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="556.16" y1="622.67" x2="551.55" y2="622.67" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
 #>       <line x1="556.16" y1="587.11" x2="551.55" y2="587.11" style="stroke-width: 0.60; stroke: #B3B3B3;"/>
-#>       <text x="546.04" y="660.13" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">0</text>
-#>       <text x="545.12" y="624.57" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="7.69px" lengthAdjust="spacingAndGlyphs">0.5</text>
-#>       <text x="546.04" y="589.01" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;Liberation Sans&quot;;" textLength="3.08px" lengthAdjust="spacingAndGlyphs">1</text>
+#>       <text x="545.95" y="660.25" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">0</text>
+#>       <text x="544.89" y="624.68" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="8.80px" lengthAdjust="spacingAndGlyphs">0.5</text>
+#>       <text x="545.95" y="589.12" style="font-size: 5.54px;fill: #B3B3B3; font-family: &quot;DejaVu Sans&quot;;" textLength="3.52px" lengthAdjust="spacingAndGlyphs">1</text>
 #>     </g>
 #>     <g clip-path="url(#cpNTQyLjM4fDcxNy42Mnw1MTEuMDF8NjY5LjYz)">
 #> </g>
 #>     <g clip-path="url(#cpMC4wMHw3MjAuMDB8MC4wMHw3MjAuMDA=)">
-#>       <text x="360.00" y="694.34" text-anchor="middle" style="font-size: 9.00px; font-family: &quot;Liberation Sans&quot;;" textLength="284.34px" lengthAdjust="spacingAndGlyphs">Mean Difference with 95% confidence interval &amp; 95% prediction interval</text>
-#>       <text x="0.00" y="708.60" style="font-size: 9.00px; font-family: &quot;Liberation Sans&quot;;" textLength="413.33px" lengthAdjust="spacingAndGlyphs">Key: NMA results in black; Pairwise MA results in grey. 95% confidence interval presented as error bars.</text>
-#>       <text x="0.00" y="718.10" style="font-size: 9.00px; font-family: &quot;Liberation Sans&quot;;" textLength="214.00px" lengthAdjust="spacingAndGlyphs">Interventions are ranked and sorted by SUCRA value.</text>
+#>       <text x="360.00" y="694.34" text-anchor="middle" style="font-size: 9.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="325.77px" lengthAdjust="spacingAndGlyphs">Mean Difference with 95% confidence interval &amp; 95% prediction interval</text>
+#>       <text x="0.00" y="708.60" style="font-size: 9.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="464.59px" lengthAdjust="spacingAndGlyphs">Key: NMA results in black; Pairwise MA results in grey. 95% confidence interval presented as error bars.</text>
+#>       <text x="0.00" y="718.10" style="font-size: 9.00px; font-family: &quot;DejaVu Sans&quot;;" textLength="239.97px" lengthAdjust="spacingAndGlyphs">Interventions are ranked and sorted by SUCRA value.</text>
 #>     </g>
 #>     <defs>
 #>       <clipPath id="cpNTkuMDR8Njg5Ljc2fDc4LjA1fDU5OS4wNA==">
